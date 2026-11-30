@@ -9,7 +9,7 @@
     "linha_de_base": null
   },
   "checagem": {
-    "checada_em": "2026-11-30T07:38:27-03:00",
+    "checada_em": "2026-11-30T18:41:03-03:00",
     "janela": {
       "inicio": "2026-11-23",
       "fim": "2026-12-07"
@@ -1882,26 +1882,23 @@
             }
           }
         ]
-      },
-      {
-        "id": 85566,
-        "comissao": "CREDN",
-        "inicio": "2026-12-02T11:30",
-        "situacao": "convocada",
-        "situacao_camara": "Convocada",
-        "link": "https://www.camara.leg.br/evento-legislativo/85566",
-        "vista_desde": "2026-11-27T22:27:08-03:00",
-        "itens": [],
-        "requerimentos": {
-          "total": 0,
-          "listados": []
-        },
-        "outros": {
-          "total": 0
-        },
-        "pauta": []
       }
     ]
   },
-  "alteracoes": []
+  "alteracoes": [
+    {
+      "detectada_em": "2026-11-30T18:41:03-03:00",
+      "tipo": "retirada_da_agenda",
+      "reuniao": {
+        "id": 85566,
+        "comissao": "CREDN",
+        "inicio": "2026-12-02T11:30",
+        "link": "https://www.camara.leg.br/evento-legislativo/85566"
+      },
+      "item": null,
+      "de": null,
+      "para": null,
+      "detalhe": null
+    }
+  ]
 }
