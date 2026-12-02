@@ -9,7 +9,7 @@
     "linha_de_base": null
   },
   "checagem": {
-    "checada_em": "2026-12-02T12:07:50-03:00",
+    "checada_em": "2026-12-02T20:23:49-03:00",
     "janela": {
       "inicio": "2026-11-25",
       "fim": "2026-12-09"
@@ -1109,8 +1109,8 @@
         "id": 83366,
         "comissao": "CE",
         "inicio": "2026-12-02T10:16",
-        "situacao": "outra",
-        "situacao_camara": "Em Andamento",
+        "situacao": "realizada",
+        "situacao_camara": "Encerrada (Final)",
         "link": "https://www.camara.leg.br/evento-legislativo/83366",
         "vista_desde": "2026-11-27T15:29:17-03:00",
         "itens": [
@@ -1136,7 +1136,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer pelo Relator, Deputado Átila Lins (PSD-AM) Iniciada a Discussão. Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer do Relator, Deputado Átila Lins (PSD-AM)"
+            }
           },
           {
             "ordem": 3,
@@ -1160,7 +1163,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer do Relator, Deputado Tarcísio Motta (PSOL-RJ), pela Deputada Professora Luciene Cavalcante (PSOL-SP) Iniciada a Discussão. Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer do Relator, Deputado Tarcício Motta (PSOL-RJ)"
+            }
           },
           {
             "ordem": 4,
@@ -1184,7 +1190,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 5,
@@ -1208,7 +1217,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer pela Relatora, Deputada Carol Dartora  (PT-PR). Iniciada a Discussão. Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer da Relatora, Deputada Carol Dartora (PT-PR)"
+            }
           },
           {
             "ordem": 6,
@@ -1232,7 +1244,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 7,
@@ -1256,7 +1271,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 8,
@@ -1280,7 +1298,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer do Relator, Deputado Tarcísio Motta (PSOL-RJ), pela Deputada Professora Luciene Cavalcante (PSOL-SP) Iniciada a Discussão. Discutiu a Matéria o Dep. Prof. Reginaldo Veras (PV-DF). Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer do Relator, Deputado Tarcísio Motta (PSOL-RJ)"
+            }
           },
           {
             "ordem": 9,
@@ -1304,7 +1325,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer do Relator, Deputado Tarcísio Motta (PSOL-RJ), pela Deputada Professora Luciene Cavalcante (PSOL-SP) Iniciada a Discussão. Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer do Relator, Deputado Tarcísio Motta (PSOL-RJ)"
+            }
           },
           {
             "ordem": 10,
@@ -1328,7 +1352,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 11,
@@ -1352,7 +1379,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer do Relator, Deputado Tarcísio Motta (PSOL-RJ), pela Deputada Professora Luciene Cavalcante (PSOL-SP). Iniciada a Discussão. Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer do Relator, Deputado Tarcísio Motta (PSOL-RJ)"
+            }
           },
           {
             "ordem": 12,
@@ -1376,7 +1406,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 13,
@@ -1400,7 +1433,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer pelo Relator, Deputado Paulo Lemos (PT-AP) Iniciada a Discussão. Discutiu a Matéria a Dep. Professora Luciene Cavalcante (PSOL-SP). Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer do Relator, Deputado Paulo Lemos (PT-AP)"
+            }
           },
           {
             "ordem": 14,
@@ -1424,7 +1460,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 15,
@@ -1448,7 +1487,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 16,
@@ -1472,7 +1514,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer do Relator, Deputado Tarcísio Motta (PSOL-RJ), pela Deputada Professora Luciene Cavalcante (PSOL-SP). Iniciada a Discussão. Discutiu a Matéria o Dep. Prof. Reginaldo Veras (PV-DF). Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer do Relator, Deputado Tarcísio Motta (PSOL-RJ)"
+            }
           },
           {
             "ordem": 17,
@@ -1496,7 +1541,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 18,
@@ -1520,7 +1568,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 19,
@@ -1544,7 +1595,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 20,
@@ -1568,7 +1622,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer do Relator, Deputado Tarcísio Motta (PSOL-RJ), pela Deputada Professora Luciene Cavalcante (PSOL-SP). Iniciada a Discussão. Discutiu a Matéria a Dep. Professora Luciene Cavalcante (PSOL-SP). Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer do Relator, Deputado Tarcísio Motta (PSOL-RJ)"
+            }
           },
           {
             "ordem": 21,
@@ -1592,7 +1649,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer do Relator, Deputado Tarcísio Motta (PSOL-RJ), pela Deputada Professora Luciene Cavalcante (PSOL-SP) Iniciada a Discussão. Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer do Relator, Deputado Tarcísio Motta (PSOL-RJ)."
+            }
           },
           {
             "ordem": 22,
@@ -1616,7 +1676,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer da Relatora, Deputada Franciane Bayer (Republicanos-RS), pela Deputada Maria Rosas (Republicanos-SP) Iniciada a Discussão. Discutiram a Matéria: Dep. Soraya Santos (PL-RJ), Dep. Prof. Reginaldo Veras (PV-DF) e Dep. Maria Rosas (REPUBLIC-SP). Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer da Relatora, Deputada Franciane Bayer  (Republicanos-RS)"
+            }
           },
           {
             "ordem": 23,
@@ -1640,7 +1703,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer pela Relatora, Deputada Carol Dartora (PT-PR) Iniciada a Discussão. Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer da Relatora, Deputada Carol Dartora (PT-PR)"
+            }
           }
         ],
         "requerimentos": {
