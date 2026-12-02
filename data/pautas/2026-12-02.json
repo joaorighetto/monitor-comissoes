@@ -9,7 +9,7 @@
     "linha_de_base": null
   },
   "checagem": {
-    "checada_em": "2026-12-02T03:11:08-03:00",
+    "checada_em": "2026-12-02T12:07:50-03:00",
     "janela": {
       "inicio": "2026-11-25",
       "fim": "2026-12-09"
@@ -1108,9 +1108,9 @@
       {
         "id": 83366,
         "comissao": "CE",
-        "inicio": "2026-12-02T10:00",
-        "situacao": "convocada",
-        "situacao_camara": "Convocada",
+        "inicio": "2026-12-02T10:16",
+        "situacao": "outra",
+        "situacao_camara": "Em Andamento",
         "link": "https://www.camara.leg.br/evento-legislativo/83366",
         "vista_desde": "2026-11-27T15:29:17-03:00",
         "itens": [
@@ -1644,7 +1644,7 @@
           }
         ],
         "requerimentos": {
-          "total": 1,
+          "total": 2,
           "listados": []
         },
         "outros": {
@@ -1879,6 +1879,16 @@
               "id": 2633153,
               "identificacao": "PL 3170/2026",
               "link": "https://www.camara.leg.br/propostas-legislativas/2633153"
+            }
+          },
+          {
+            "chave": "p:2628070",
+            "ordem": 24,
+            "titulo": "REL 2/2026 CE",
+            "proposicao": {
+              "id": 2628070,
+              "identificacao": "REQ 40/2026",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2628070"
             }
           }
         ]
