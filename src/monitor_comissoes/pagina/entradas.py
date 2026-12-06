@@ -195,10 +195,10 @@ def _mudancas_do_dia(pasta: Path, dia: date, atual: dict) -> dict | None:
     documento = _lido(caminho, "arquivo de mudanças")
     meta = documento.get("meta")
     versao = meta.get("versao_formato") if isinstance(meta, dict) else None
-    if versao != mud.VERSAO_FORMATO:
+    if isinstance(versao, bool) or versao not in mud.VERSOES_SUPORTADAS:
         raise FalhaDePagina(
             f"arquivo de mudanças {caminho}: versao_formato {versao!r} não suportada "
-            f"(esperada {mud.VERSAO_FORMATO})"
+            f"(esperada uma de {list(mud.VERSOES_SUPORTADAS)})"
         )
     try:
         mud.validar_arquivo(documento)

@@ -1,4 +1,4 @@
-"""Avisos de relator indeterminado e de principal não localizada (AVI, US6)."""
+"""Avisos do dia: relator indeterminado, tramitações incompletas e principal não localizada."""
 
 import json
 
@@ -185,3 +185,19 @@ def test_atual_ausente_num_dia_normal_falha(tmp_path):
 
     with pytest.raises(FalhaDeEnvio, match="atual.json"):
         montar_mensagem_do_dia(caminhos, CONFIG, AGORA.date())
+
+
+def test_tramitacoes_incompletas_tem_bloco_proprio_entre_relator_e_principal():
+    incompleta = item(2394641, "PL 4894/2023", "CREDN") | {
+        "motivo": "tramitações incompletas na API da Câmara"
+    }
+    relator = item(1, "PL 1/2024", "CE") | {"motivo": "relator indeterminado hoje"}
+
+    blocos = blocos_de_aviso([relator, incompleta], [item(2, "PL 2/2024", "CE")], CONFIG)
+
+    assert [b.splitlines()[0] for b in blocos] == [
+        "⚠ 1 item com relator indeterminado:",
+        "⚠ 1 item com tramitações incompletas na API:",
+        "⚠ 1 item com principal não localizada:",
+    ]
+    assert "• PL 4894/2023 (CREDN)" in blocos[1]

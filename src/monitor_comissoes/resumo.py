@@ -7,6 +7,7 @@ from datetime import date, datetime
 
 from .config import Config
 from .estoque import BRASILIA
+from .mudancas import MOTIVO_TRAMITACOES_INCOMPLETAS
 
 LIMITE = 4096  # unidades UTF-16 de uma mensagem do Telegram
 LIMITE_AVISO = 1200  # unidades que a lista de itens de cada aviso pode ocupar
@@ -293,7 +294,8 @@ def _bloco_de_aviso(titulo: str, itens: list[dict]) -> str:
 def blocos_de_aviso(
     ressalvas: list[dict], sem_principal: list[dict], config: Config
 ) -> tuple[str, ...]:
-    """Os avisos do dia (FR-007): relator indeterminado e principal não localizada.
+    """Os avisos do dia (FR-007): relator indeterminado, tramitações incompletas na API e principal
+    não localizada.
 
     Cada família só existe com contagem maior que zero. Os itens seguem a comissão da
     configuração e depois o `id`.
@@ -303,9 +305,13 @@ def blocos_de_aviso(
     def ordenar(itens: list[dict]) -> list[dict]:
         return sorted(itens, key=lambda i: (posicao.get(i["comissao"], len(posicao)), i["id"]))
 
+    incompletas = [r for r in ressalvas if r.get("motivo") == MOTIVO_TRAMITACOES_INCOMPLETAS]
+    de_relator = [r for r in ressalvas if r.get("motivo") != MOTIVO_TRAMITACOES_INCOMPLETAS]
     blocos = []
-    if ressalvas:
-        blocos.append(_bloco_de_aviso("relator indeterminado", ordenar(ressalvas)))
+    if de_relator:
+        blocos.append(_bloco_de_aviso("relator indeterminado", ordenar(de_relator)))
+    if incompletas:
+        blocos.append(_bloco_de_aviso("tramitações incompletas na API", ordenar(incompletas)))
     if sem_principal:
         blocos.append(_bloco_de_aviso("principal não localizada", ordenar(sem_principal)))
     return tuple(blocos)

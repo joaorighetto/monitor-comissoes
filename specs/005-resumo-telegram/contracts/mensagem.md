@@ -96,7 +96,7 @@ Quando `meta.retrato_anterior.dia` e `meta.retrato.dia` distam mais de um dia, u
   https://...
 ```
 
-- Primeiro `relator indeterminado` (das `ressalvas`), depois `principal não localizada` (dos itens do `atual.json`). Cada aviso só existe quando a contagem é maior que zero.
+- Primeiro `relator indeterminado` (das `ressalvas`), depois `tramitações incompletas na API` (das `ressalvas` com esse motivo, desde 06/12/2026), depois `principal não localizada` (dos itens do `atual.json`). Cada aviso só existe quando a contagem é maior que zero.
 - Plural pela contagem (`1 item`, `2 itens`).
 - A **contagem é sempre inteira**. A lista de itens de cada aviso ocupa no máximo **1.200 unidades**; o que não couber vira, na linha seguinte, `• e mais M itens` (sem link, `M` exato).
 - Ordem dos itens: comissão da configuração, depois `id`.

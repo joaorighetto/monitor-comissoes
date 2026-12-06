@@ -74,10 +74,10 @@ def test_mudancas_que_nao_sao_objeto_falham(tmp_path):
 
 def test_versao_de_formato_desconhecida_falha_antes_de_ler_o_resto(tmp_path):
     documento = a.completo()
-    documento["meta"]["versao_formato"] = 2
+    documento["meta"]["versao_formato"] = 99
     documento["eventos"] = "outra forma"
 
-    with pytest.raises(FalhaDeEnvio, match="versao_formato 2"):
+    with pytest.raises(FalhaDeEnvio, match="versao_formato 99"):
         ler_mudancas(gravar(tmp_path, "m.json", documento), a.status_ok())
 
 

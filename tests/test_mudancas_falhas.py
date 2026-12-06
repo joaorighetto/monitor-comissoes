@@ -113,21 +113,25 @@ def test_erro_de_rede_nas_tramitacoes_da_comparacao_falha_e_repete_como_a_coleta
     assert len(dormidas.pedidos) == 3  # três esperas entre as quatro tentativas
 
 
-def test_resposta_sem_a_sequencia_de_hoje_do_lote_e_formato_alterado_e_nao_repete(
+def test_resposta_sem_a_sequencia_de_hoje_do_lote_vira_ressalva_e_a_lista_e_publicada(
     caminhos, agora, capsys
 ):
     transporte = TransporteFalso()
     ontem_pronto(caminhos, transporte, agora, consulta_tramitacoes_de_quem_saiu=True)
-    antes = foto(caminhos)
     transporte.tramitacoes_sinteticas = True  # lista neutra com a sequência 1 apenas
     dormidas = Dormidas()
     capsys.readouterr()
 
     codigo = executar_main(caminhos, transporte, Relogio(agora + timedelta(days=1)), dormidas)
 
-    situacao = falhou(caminhos, antes, capsys, codigo, FORMATO_ALTERADO, "a sequência 134")
-    assert str(PL_SAIU) in situacao["falha"]["motivo"]
-    assert situacao["tentativas"] == 1 and dormidas.pedidos == []
+    assert codigo == 0, capsys.readouterr().err
+    assert ler(caminhos["status"])["resultado"] == "ok"
+    (arquivo,) = sorted((caminhos["atual"].parent / "mudancas").glob("*.json"))[-1:]
+    ressalvas = ler(arquivo)["ressalvas"]
+    assert (PL_SAIU, "tramitações incompletas na API da Câmara") in [
+        (r["id"], r["motivo"]) for r in ressalvas
+    ]
+    assert dormidas.pedidos == []
 
 
 def test_sequencia_de_hoje_menor_que_a_anterior_e_formato_alterado(caminhos, agora, capsys):

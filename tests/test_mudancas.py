@@ -104,7 +104,7 @@ def test_o_arquivo_tem_meta_eventos_e_ressalvas_na_ordem_fixa():
         "total_eventos",
         "total_por_tipo",
     ]
-    assert documento["meta"]["versao_formato"] == 1
+    assert documento["meta"]["versao_formato"] == 2
     assert documento["meta"]["data"] == "2026-10-19"
     assert documento["meta"]["retrato"] == RETRATO
     assert documento["meta"]["retrato_anterior"] == ANTERIOR
@@ -204,7 +204,7 @@ def test_serializacao_igual_a_dos_outros_arquivos_de_dados():
     assert '"identificacao": "PL 1/2020"' in texto
     assert "\\u" not in texto  # ensure_ascii desligado: "chegou à comissão" sai legível
     assert "chegou à comissão" in texto
-    assert texto.startswith('{\n  "meta": {\n    "versao_formato": 1,')
+    assert texto.startswith('{\n  "meta": {\n    "versao_formato": 2,')
 
 
 # --- validar_arquivo: o que passa ---
@@ -762,18 +762,40 @@ def test_apensado_que_entrou_consulta_a_referencia_e_uma_vez_so_por_referencia()
     assert fonte.consultas.count(PL_3514_2023) == 1
 
 
-def test_resposta_sem_a_sequencia_do_lote_de_hoje_e_formato_alterado():
+def test_resposta_sem_a_sequencia_do_lote_de_hoje_vira_ressalva_e_nao_derruba_a_lista():
+    # A API pode levar dias para mostrar uma tramitação que o lote já tem, ou nunca mostrá-la
+    # (PL 4894/2023, nov/2026). Vale o que a API já tem, e o item ganha a ressalva (research R6).
     item = s.item(PL_3514_2023, comissao="CREDN", sequencia=999)
+    existente = max(t.sequencia for t in real(PL_3514_2023))
+    outro = s.item(7, comissao="CE", sequencia=existente)
 
-    with pytest.raises(FalhaDeColeta) as erro:
-        rodar(
-            anterior_com([], "2025-07-07T04:30:00+00:00"),
-            hoje_com([item]),
-            Fonte({PL_3514_2023: real(PL_3514_2023)}),
-        )
+    documento = rodar(
+        anterior_com([], "2025-07-07T04:30:00+00:00"),
+        hoje_com([item, outro]),
+        Fonte({PL_3514_2023: real(PL_3514_2023), 7: real(PL_3514_2023)}),
+    )
 
-    assert erro.value.categoria == FORMATO_ALTERADO
-    assert "999" in erro.value.motivo and str(PL_3514_2023) in erro.value.motivo
+    validar_arquivo(documento)
+    assert [e["id"] for e in so(documento, "entrou")] == [7, PL_3514_2023]
+    assert [(r["id"], r["motivo"]) for r in documento["ressalvas"]] == [
+        (PL_3514_2023, "tramitações incompletas na API da Câmara")
+    ]
+
+
+def test_ressalva_de_tramitacoes_incompletas_nao_vale_na_versao_1():
+    ressalva = {
+        "id": 1,
+        "identificacao": "PL 1/2020",
+        "comissao": "CE",
+        "link": "https://www.camara.leg.br/propostas-legislativas/1",
+        "motivo": "tramitações incompletas na API da Câmara",
+    }
+    documento = arquivo(ressalvas=[ressalva])
+    validar_arquivo(documento)
+    documento["meta"]["versao_formato"] = 1
+
+    with pytest.raises(FalhaDeColeta, match="ressalva fora do contrato"):
+        validar_arquivo(documento)
 
 
 # ---- saiu ----

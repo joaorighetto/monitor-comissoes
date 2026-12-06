@@ -16,7 +16,10 @@ from .relatoria import inicio_da_passagem
 from .retratos import Comparacao
 from .tramitacoes import Tramitacao
 
-VERSAO_FORMATO = 1
+VERSAO_FORMATO = 2
+# Versões que a leitura aceita. A 2 só acrescenta o motivo de ressalva das tramitações incompletas
+# (research R6): um arquivo da versão 1 continua válido, mas não pode trazer esse motivo.
+VERSOES_SUPORTADAS = (1, 2)
 LINK_OFICIAL = "https://www.camara.leg.br/propostas-legislativas/"
 
 # Ordem de saída dos tipos de evento (PRODUCT.md, §5.6).
@@ -54,10 +57,12 @@ MOTIVOS_DE_SAIDA = (
     "nao_determinado",
 )
 MOTIVOS_DE_LINHA_DE_BASE = ("primeiro retrato", "formato anterior incompatível")
+MOTIVO_TRAMITACOES_INCOMPLETAS = "tramitações incompletas na API da Câmara"
 MOTIVOS_DE_RESSALVA = (
     "relator indeterminado ontem",
     "relator indeterminado hoje",
     "relator indeterminado nos dois retratos",
+    MOTIVO_TRAMITACOES_INCOMPLETAS,
 )
 
 # Situação (texto exato de `ultimoStatus_descricaoSituacao`) -> código do motivo de saída.
@@ -191,6 +196,8 @@ class _Contexto:
         self._cache: dict[int, list[Tramitacao]] = {}
         self.corte = corte
         self.ids_hoje = ids_hoje
+        # (referência, sequência do lote) cuja tramitação ainda não está na API (research R6).
+        self.incompletas: set[tuple[int, int]] = set()
 
     def tramitacoes(self, id_referencia: int) -> list[Tramitacao]:
         if id_referencia not in self._cache:
@@ -212,16 +219,13 @@ def _dia(t: Tramitacao) -> date:
 def _ate_hoje(ctx: _Contexto, id_referencia: int, sequencia_de_hoje: int) -> list[Tramitacao]:
     """As tramitações da referência até a sequência do lote de hoje (research R6).
 
-    A resposta DEVE conter essa sequência; senão, a API e o lote não descrevem o mesmo momento e
-    o arquivo de hoje seria incerto. Lançamentos posteriores ao lote ficam para amanhã.
+    Lançamentos posteriores ao lote ficam para amanhã. Se a API ainda não tem a sequência do lote
+    (ela pode levar dias para aparecer, ou nunca aparecer), vale o que a API já tem até ela, e o
+    item ganha a ressalva de tramitações incompletas: a falta de um item não derruba a lista.
     """
     todas = ctx.tramitacoes(id_referencia)
     if not any(x.sequencia == sequencia_de_hoje for x in todas):
-        raise FalhaDeColeta(
-            FORMATO_ALTERADO,
-            f"tramitações da proposição {id_referencia}: "
-            f"a sequência {sequencia_de_hoje} do lote não existe na resposta",
-        )
+        ctx.incompletas.add((id_referencia, sequencia_de_hoje))
     return [x for x in todas if x.sequencia <= sequencia_de_hoje]
 
 
@@ -358,6 +362,22 @@ def _relator_do_evento(relator: dict | None) -> dict | None:
     return {k: relator[k] for k in ("id", "nome", "partido_hoje")}
 
 
+def _ressalva_de(item: dict, motivo: str) -> dict:
+    return {
+        "id": item["id"],
+        "identificacao": item["identificacao"],
+        "comissao": item["comissao"],
+        "link": item["link"],
+        "motivo": motivo,
+    }
+
+
+def _se_incompleta(ctx: _Contexto, item: dict, referencia: int, sequencia: int) -> list[dict]:
+    if (referencia, sequencia) in ctx.incompletas:
+        return [_ressalva_de(item, MOTIVO_TRAMITACOES_INCOMPLETAS)]
+    return []
+
+
 def _ressalva(item: dict, ontem: bool, hoje: bool) -> dict:
     quando = {
         (True, False): "ontem",
@@ -474,15 +494,27 @@ def comparar(
     sem_estado = EstadoDeSaida(False, None, None, None, None, None, False)
 
     eventos: list[dict] = []
-    for id_ in sorted(de_hoje.keys() - anteriores.keys()):
-        eventos += _entrou(ctx, de_hoje[id_])
-    for id_ in sorted(anteriores.keys() - de_hoje.keys()):
-        eventos += _saiu(ctx, anteriores[id_], estados_de_saida.get(id_, sem_estado))
     ressalvas: list[dict] = []
+    for id_ in sorted(de_hoje.keys() - anteriores.keys()):
+        item = de_hoje[id_]
+        eventos += _entrou(ctx, item)
+        ressalvas += _se_incompleta(
+            ctx, item, _referencia_id(item), item["ultimo_status_sequencia"]
+        )
+    for id_ in sorted(anteriores.keys() - de_hoje.keys()):
+        estado = estados_de_saida.get(id_, sem_estado)
+        eventos += _saiu(ctx, anteriores[id_], estado)
+        if estado.existe:
+            ressalvas += _se_incompleta(
+                ctx, anteriores[id_], estado.referencia_id, estado.sequencia
+            )
     for id_ in sorted(anteriores.keys() & de_hoje.keys()):
-        dos_eventos, das_ressalvas = _mantido(ctx, anteriores[id_], de_hoje[id_])
+        h = de_hoje[id_]
+        dos_eventos, das_ressalvas = _mantido(ctx, anteriores[id_], h)
         eventos += dos_eventos
         ressalvas += das_ressalvas
+        ressalvas += _se_incompleta(ctx, h, _referencia_id(h), h["ultimo_status_sequencia"])
+    ressalvas.sort(key=lambda r: (r["id"], MOTIVOS_DE_RESSALVA.index(r["motivo"])))
     return montar_arquivo(
         data=hoje,
         retrato=retrato,
@@ -559,7 +591,7 @@ def _validar_meta(meta, documento: dict) -> None:
     ]
     if not isinstance(meta, dict) or list(meta) != campos:
         raise _invalido(f"campos do meta devem ser {campos}")
-    if meta["versao_formato"] != VERSAO_FORMATO:
+    if isinstance(meta["versao_formato"], bool) or meta["versao_formato"] not in VERSOES_SUPORTADAS:
         raise _invalido(f"versao_formato {meta['versao_formato']!r} não suportada")
     if not _texto_cheio(meta["data"]):
         raise _invalido("meta.data deve ser texto")
@@ -704,7 +736,7 @@ def _validar_evento(e, posicao: int) -> tuple[int, str]:
     return e["id"], e["tipo"]
 
 
-def _validar_ressalva(r, posicao: int) -> None:
+def _validar_ressalva(r, posicao: int, versao: int) -> None:
     onde = f"ressalvas[{posicao}]"
     if not (
         isinstance(r, dict)
@@ -715,6 +747,7 @@ def _validar_ressalva(r, posicao: int) -> None:
         and isinstance(r["link"], str)
         and r["link"].startswith(LINK_OFICIAL)
         and r["motivo"] in MOTIVOS_DE_RESSALVA
+        and not (versao == 1 and r["motivo"] == MOTIVO_TRAMITACOES_INCOMPLETAS)
     ):
         raise _invalido(f"{onde}: ressalva fora do contrato")
 
@@ -737,4 +770,4 @@ def validar_arquivo(documento: dict) -> None:
         vistos.add(chave)
     _validar_meta(documento["meta"], documento)
     for posicao, r in enumerate(documento["ressalvas"]):
-        _validar_ressalva(r, posicao)
+        _validar_ressalva(r, posicao, documento["meta"]["versao_formato"])

@@ -333,7 +333,7 @@ def test_arquivo_dentro_da_janela_corrompido_falha_com_o_nome(tmp_path):
 
 def test_arquivo_de_versao_desconhecida_falha(tmp_path):
     documento = p.arquivo_de_mudancas("2026-10-19", dia_anterior="2026-10-18")
-    documento["meta"]["versao_formato"] = 2
+    documento["meta"]["versao_formato"] = 99
     gravar(tmp_path / "2026-10-19.json", documento)
 
     motivo = falha_de(entradas.ler_janela, tmp_path, retrato_do_dia_20())
