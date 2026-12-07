@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "versao_formato": 2,
+    "data": "2026-12-07",
+    "retrato": {
+      "dia": "2026-12-07",
+      "dados_camara_em": "2026-12-07T04:31:36+00:00"
+    },
+    "retrato_anterior": {
+      "dia": "2026-11-11",
+      "dados_camara_em": "2026-11-11T04:31:29+00:00"
+    },
+    "linha_de_base": null,
+    "total_eventos": 5,
+    "total_por_tipo": {
+      "entrou": 0,
+      "saiu": 2,
+      "situacao": 3,
+      "relator": 0,
+      "parecer": 0,
+      "etiquetas": 0
+    }
+  },
+  "eventos": [
+    {
+      "tipo": "saiu",
+      "id": 2550693,
+      "identificacao": "PL 4127/2025",
+      "comissao": "CE",
+      "link": "https://www.camara.leg.br/propostas-legislativas/2550693",
+      "motivo": {
+        "codigo": "outro_orgao",
+        "texto": "foi para outro órgão"
+      },
+      "destino": {
+        "orgao": "CASP",
+        "situacao": "Aguardando Designação de Relator(a)",
+        "apensado_a": null
+      },
+      "outros_fatos": [],
+      "tramitacoes": [
+        {
+          "sequencia": 22,
+          "data_hora": "2026-11-18T10:00",
+          "orgao": "CE",
+          "codigo": "330",
+          "descricao": "Leitura e publicação do Parecer"
+        },
+        {
+          "sequencia": 23,
+          "data_hora": "2026-11-18T10:00",
+          "orgao": "CE",
+          "codigo": "220",
+          "descricao": "Discussão (Inicio e Continuacao)"
+        },
+        {
+          "sequencia": 24,
+          "data_hora": "2026-11-18T10:00",
+          "orgao": "CE",
+          "codigo": "227",
+          "descricao": "Encerramento de Discussão"
+        },
+        {
+          "sequencia": 25,
+          "data_hora": "2026-11-18T10:00",
+          "orgao": "CE",
+          "codigo": "231",
+          "descricao": "Votação"
+        },
+        {
+          "sequencia": 26,
+          "data_hora": "2026-11-18T10:00",
+          "orgao": "CE",
+          "codigo": "336",
+          "descricao": "Aprovação do Parecer"
+        },
+        {
+          "sequencia": 29,
+          "data_hora": "2026-11-23T11:18",
+          "orgao": "CASP",
+          "codigo": "500",
+          "descricao": "Recebimento"
+        },
+        {
+          "sequencia": 30,
+          "data_hora": "2026-11-24T18:11",
+          "orgao": "CCP",
+          "codigo": "604",
+          "descricao": "Publicação de Proposição"
+        },
+        {
+          "sequencia": 31,
+          "data_hora": "2026-11-25T00:00",
+          "orgao": "CCP",
+          "codigo": "604",
+          "descricao": "Publicação de Proposição"
+        }
+      ]
+    },
+    {
+      "tipo": "situacao",
+      "id": 2257023,
+      "identificacao": "PL 3701/2020",
+      "comissao": "CE",
+      "link": "https://www.camara.leg.br/propostas-legislativas/2257023",
+      "de": "Aguardando Deliberação",
+      "para": "Pronta para Pauta",
+      "comissao_de": "CE",
+      "tramitacoes": [
+        {
+          "sequencia": 68,
+          "data_hora": "2026-11-11T10:00",
+          "orgao": "CE",
+          "codigo": "250",
+          "descricao": "Retirada de Pauta"
+        }
+      ]
+    },
+    {
+      "tipo": "situacao",
+      "id": 2388105,
+      "identificacao": "PL 4501/2023",
+      "comissao": "CE",
+      "link": "https://www.camara.leg.br/propostas-legislativas/2388105",
+      "de": "Pronta para Pauta",
+      "para": "Aguardando Deliberação",
+      "comissao_de": "CE",
+      "tramitacoes": []
+    },
+    {
+      "tipo": "situacao",
+      "id": 2430304,
+      "identificacao": "PL 1461/2024",
+      "comissao": "CE",
+      "link": "https://www.camara.leg.br/propostas-legislativas/2430304",
+      "de": "Pronta para Pauta",
+      "para": "Aguardando Deliberação",
+      "comissao_de": "CE",
+      "tramitacoes": []
+    },
+    {
+      "tipo": "saiu",
+      "id": 2394641,
+      "identificacao": "PL 4894/2023",
+      "comissao": "CREDN",
+      "link": "https://www.camara.leg.br/propostas-legislativas/2394641",
+      "motivo": {
+        "codigo": "outro_orgao",
+        "texto": "foi para outro órgão"
+      },
+      "destino": {
+        "orgao": "CCJC",
+        "situacao": "Aguardando Designação de Relator(a)",
+        "apensado_a": null
+      },
+      "outros_fatos": [],
+      "tramitacoes": [
+        {
+          "sequencia": 38,
+          "data_hora": "2026-11-17T11:07",
+          "orgao": "CCP",
+          "codigo": "604",
+          "descricao": "Publicação de Proposição"
+        },
+        {
+          "sequencia": 39,
+          "data_hora": "2026-11-17T00:00",
+          "orgao": "CCP",
+          "codigo": "604",
+          "descricao": "Publicação de Proposição"
+        },
+        {
+          "sequencia": 40,
+          "data_hora": "2026-11-23T14:34",
+          "orgao": "CCJC",
+          "codigo": "500",
+          "descricao": "Recebimento"
+        }
+      ]
+    }
+  ],
+  "ressalvas": [
+    {
+      "id": 2394641,
+      "identificacao": "PL 4894/2023",
+      "comissao": "CREDN",
+      "link": "https://www.camara.leg.br/propostas-legislativas/2394641",
+      "motivo": "tramitações incompletas na API da Câmara"
+    }
+  ]
+}
