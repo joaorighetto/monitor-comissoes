@@ -125,6 +125,21 @@ def test_dois_avisos_cheios_ainda_cabem_com_eventos_sob_o_teto():
     assert "e mais" in texto.split("\n\n")[-1]
 
 
+def test_tres_avisos_cheios_dividem_o_espaco_e_cabem_com_eventos_sob_o_teto():
+    motivo = {"motivo": "tramitações incompletas na API da Câmara"}
+    ressalvas = [item(1000 + i, f"PL {i}/2024", "CE") for i in range(300)]
+    incompletas = [item(3000 + i, f"PL {i}/2023", "CE") | motivo for i in range(300)]
+    principais = [item(5000 + i, f"PL {i}/2025", "CREDN") for i in range(300)]
+    blocos = blocos_de_aviso(ressalvas + incompletas, principais, CONFIG)
+
+    texto = montar_normal(a.muitos_eventos(300), a.status_ok(), CONFIG, blocos)
+
+    assert len(blocos) == 3
+    assert sum(tamanho(b) for b in blocos) <= 2 * LIMITE_AVISO
+    assert tamanho(texto) <= LIMITE
+    assert all(bloco in texto for bloco in blocos)
+
+
 # --- ponta a ponta (T018) ----------------------------------------------------------------------
 
 

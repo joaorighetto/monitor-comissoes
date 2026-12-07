@@ -782,6 +782,26 @@ def test_resposta_sem_a_sequencia_do_lote_de_hoje_vira_ressalva_e_nao_derruba_a_
     ]
 
 
+def test_ressalva_de_tramitacoes_incompletas_so_para_quem_consultou_a_referencia():
+    # A principal ficou com a mesma sequência (nada consultado, nada faltando no evento dela);
+    # o apensado que entrou consultou a mesma referência e achou a falha: só ele ganha a ressalva.
+    principal = s.item(PL_3514_2023, comissao="CREDN", sequencia=999)
+    apensado_ = s.item(
+        101, comissao="CREDN", sequencia=999, apensado_a=s.apensado(PL_3514_2023, "PL 3514/2023")
+    )
+
+    documento = rodar(
+        anterior_com([principal], "2025-07-07T04:30:00+00:00"),
+        hoje_com([principal, apensado_]),
+        Fonte({PL_3514_2023: real(PL_3514_2023)}),
+    )
+
+    validar_arquivo(documento)
+    assert [(r["id"], r["motivo"]) for r in documento["ressalvas"]] == [
+        (101, "tramitações incompletas na API da Câmara")
+    ]
+
+
 def test_ressalva_de_tramitacoes_incompletas_nao_vale_na_versao_1():
     ressalva = {
         "id": 1,

@@ -39,7 +39,7 @@ Sem categoria nova (research R9). A mensagem sempre diz o arquivo ou a proposiç
 | Retrato anterior ilegível, fora do contrato ou com id repetido | `interna` | `retrato anterior inválido (data/atual.json): campo itens` |
 | Retrato com data posterior à da execução | `interna` | `retrato anterior de data futura (2026-10-20)` |
 | Rede ou HTTP nas tramitações | `fonte_indisponivel` | como na REL |
-| Tramitações sem a sequência de hoje, ou sequência de hoje menor que a anterior | `formato_alterado` | `tramitações da proposição 2267727: a sequência 43 do lote não existe` |
+| Sequência de hoje menor que a anterior (tramitações sem a sequência de hoje **não** falham desde 06/12/2026: viram ressalva) | `formato_alterado` | `proposição 2267727: a sequência do último status regrediu de 43 para 41` |
 
 ## Workflow (`.github/workflows/coleta-diaria.yml`)
 

@@ -341,6 +341,21 @@ def test_arquivo_de_versao_desconhecida_falha(tmp_path):
     assert "2026-10-19.json" in motivo and "versao_formato" in motivo
 
 
+def test_janela_com_arquivos_das_versoes_1_e_2_e_lida(tmp_path):
+    # O histórico de 7 dias mistura arquivos de antes (versão 1) e depois de 06/12/2026 (versão 2).
+    antigo = p.arquivo_de_mudancas("2026-10-18", dia_anterior="2026-10-17")
+    antigo["meta"]["versao_formato"] = 1
+    gravar(tmp_path / "2026-10-18.json", antigo)
+    gravar(
+        tmp_path / "2026-10-19.json", p.arquivo_de_mudancas("2026-10-19", dia_anterior="2026-10-18")
+    )
+
+    janela = dict(entradas.ler_janela(tmp_path, retrato_do_dia_20()))
+
+    assert janela[date(2026, 10, 18)]["meta"]["versao_formato"] == 1
+    assert janela[date(2026, 10, 19)]["meta"]["versao_formato"] == 2
+
+
 def test_arquivo_fora_do_contrato_falha(tmp_path):
     documento = p.arquivo_de_mudancas("2026-10-19", dia_anterior="2026-10-18")
     documento["meta"]["total_eventos"] = 7

@@ -8,7 +8,7 @@ A feature **não cria arquivo de dados** e não altera nenhum contrato existente
 |---|---|---|
 | `data/atual.json` | [COL](../001-coleta-estoque-filtrado/contracts/), [REL](../003-relatoria-novo-atual/contracts/atual-json.md), [MUD](../004-mudancas-desde-ontem/contracts/atual-json.md); `versao_formato` 2 ou 3 | `meta.gerado_em`, `meta.dados_camara_em`, `meta.comissoes`, `meta.total_itens`, `meta.total_por_comissao` e, por item, os campos listados em `ItemDaLista` |
 | `data/status.json` | [AGE](../002-execucao-diaria-agendada/contracts/status-json.md); `versao_formato` 1 | `resultado`, `verificado_em`, `data_referencia`, `falha.motivo`, `ultimo_retrato_bom.dados_camara_em` |
-| `data/mudancas/AAAA-MM-DD.json` | [MUD](../004-mudancas-desde-ontem/contracts/mudancas-json.md); `versao_formato` 1 | `meta.data`, `meta.retrato`, `meta.retrato_anterior`, `meta.linha_de_base`, `meta.total_eventos`, `eventos`. As `ressalvas` não são exibidas |
+| `data/mudancas/AAAA-MM-DD.json` | [MUD](../004-mudancas-desde-ontem/contracts/mudancas-json.md); `versao_formato` 1 ou 2 | `meta.data`, `meta.retrato`, `meta.retrato_anterior`, `meta.linha_de_base`, `meta.total_eventos`, `eventos`. As `ressalvas` não são exibidas |
 
 ## Valores da página
 

@@ -11,6 +11,7 @@ from .mudancas import MOTIVO_TRAMITACOES_INCOMPLETAS
 
 LIMITE = 4096  # unidades UTF-16 de uma mensagem do Telegram
 LIMITE_AVISO = 1200  # unidades que a lista de itens de cada aviso pode ocupar
+LIMITE_AVISOS = 2400  # unidades que os avisos do dia, somados, podem ocupar
 
 
 def tamanho(texto: str) -> int:
@@ -272,8 +273,8 @@ def montar_coleta_nao_rodou(status: dict | None, hoje: date) -> str:
 # --- avisos (US6) ------------------------------------------------------------------------------
 
 
-def _bloco_de_aviso(titulo: str, itens: list[dict]) -> str:
-    """Um aviso: contagem inteira e lista de itens até `LIMITE_AVISO`; o resto vira `e mais M`."""
+def _bloco_de_aviso(titulo: str, itens: list[dict], limite: int = LIMITE_AVISO) -> str:
+    """Um aviso: contagem inteira e lista de itens até `limite`; o resto vira `e mais M`."""
     total = len(itens)
     cabecalho = f"⚠ {_itens(total)} com {titulo}:"
 
@@ -286,7 +287,7 @@ def _bloco_de_aviso(titulo: str, itens: list[dict]) -> str:
         return "\n".join(linhas)
 
     quantos = 0
-    while quantos < total and tamanho(montar(quantos + 1)) <= LIMITE_AVISO:
+    while quantos < total and tamanho(montar(quantos + 1)) <= limite:
         quantos += 1
     return montar(quantos)
 
@@ -298,7 +299,8 @@ def blocos_de_aviso(
     não localizada.
 
     Cada família só existe com contagem maior que zero. Os itens seguem a comissão da
-    configuração e depois o `id`.
+    configuração e depois o `id`. Cada aviso ocupa até `LIMITE_AVISO`, e os avisos somados até
+    `LIMITE_AVISOS`: com três famílias, cada uma fica com um terço, para a mensagem caber.
     """
     posicao = {c: i for i, c in enumerate(config.comissoes)}
 
@@ -307,11 +309,16 @@ def blocos_de_aviso(
 
     incompletas = [r for r in ressalvas if r.get("motivo") == MOTIVO_TRAMITACOES_INCOMPLETAS]
     de_relator = [r for r in ressalvas if r.get("motivo") != MOTIVO_TRAMITACOES_INCOMPLETAS]
-    blocos = []
-    if de_relator:
-        blocos.append(_bloco_de_aviso("relator indeterminado", ordenar(de_relator)))
-    if incompletas:
-        blocos.append(_bloco_de_aviso("tramitações incompletas na API", ordenar(incompletas)))
-    if sem_principal:
-        blocos.append(_bloco_de_aviso("principal não localizada", ordenar(sem_principal)))
-    return tuple(blocos)
+    familias = [
+        (titulo, itens)
+        for titulo, itens in (
+            ("relator indeterminado", de_relator),
+            ("tramitações incompletas na API", incompletas),
+            ("principal não localizada", sem_principal),
+        )
+        if itens
+    ]
+    if not familias:
+        return ()
+    limite = min(LIMITE_AVISO, LIMITE_AVISOS // len(familias))
+    return tuple(_bloco_de_aviso(titulo, ordenar(itens), limite) for titulo, itens in familias)

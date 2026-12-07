@@ -196,8 +196,9 @@ class _Contexto:
         self._cache: dict[int, list[Tramitacao]] = {}
         self.corte = corte
         self.ids_hoje = ids_hoje
-        # (referência, sequência do lote) cuja tramitação ainda não está na API (research R6).
-        self.incompletas: set[tuple[int, int]] = set()
+        # Se o item em comparação pediu uma sequência do lote que a API ainda não tem (research
+        # R6). Zerado a cada item: só ganha a ressalva quem consultou as tramitações.
+        self.incompleta = False
 
     def tramitacoes(self, id_referencia: int) -> list[Tramitacao]:
         if id_referencia not in self._cache:
@@ -225,7 +226,7 @@ def _ate_hoje(ctx: _Contexto, id_referencia: int, sequencia_de_hoje: int) -> lis
     """
     todas = ctx.tramitacoes(id_referencia)
     if not any(x.sequencia == sequencia_de_hoje for x in todas):
-        ctx.incompletas.add((id_referencia, sequencia_de_hoje))
+        ctx.incompleta = True
     return [x for x in todas if x.sequencia <= sequencia_de_hoje]
 
 
@@ -372,8 +373,10 @@ def _ressalva_de(item: dict, motivo: str) -> dict:
     }
 
 
-def _se_incompleta(ctx: _Contexto, item: dict, referencia: int, sequencia: int) -> list[dict]:
-    if (referencia, sequencia) in ctx.incompletas:
+def _se_incompleta(ctx: _Contexto, item: dict) -> list[dict]:
+    """A ressalva de tramitações incompletas do item que acabou de ser comparado, se houver."""
+    if ctx.incompleta:
+        ctx.incompleta = False
         return [_ressalva_de(item, MOTIVO_TRAMITACOES_INCOMPLETAS)]
     return []
 
@@ -498,22 +501,16 @@ def comparar(
     for id_ in sorted(de_hoje.keys() - anteriores.keys()):
         item = de_hoje[id_]
         eventos += _entrou(ctx, item)
-        ressalvas += _se_incompleta(
-            ctx, item, _referencia_id(item), item["ultimo_status_sequencia"]
-        )
+        ressalvas += _se_incompleta(ctx, item)
     for id_ in sorted(anteriores.keys() - de_hoje.keys()):
-        estado = estados_de_saida.get(id_, sem_estado)
-        eventos += _saiu(ctx, anteriores[id_], estado)
-        if estado.existe:
-            ressalvas += _se_incompleta(
-                ctx, anteriores[id_], estado.referencia_id, estado.sequencia
-            )
+        eventos += _saiu(ctx, anteriores[id_], estados_de_saida.get(id_, sem_estado))
+        ressalvas += _se_incompleta(ctx, anteriores[id_])
     for id_ in sorted(anteriores.keys() & de_hoje.keys()):
         h = de_hoje[id_]
         dos_eventos, das_ressalvas = _mantido(ctx, anteriores[id_], h)
         eventos += dos_eventos
         ressalvas += das_ressalvas
-        ressalvas += _se_incompleta(ctx, h, _referencia_id(h), h["ultimo_status_sequencia"])
+        ressalvas += _se_incompleta(ctx, h)
     ressalvas.sort(key=lambda r: (r["id"], MOTIVOS_DE_RESSALVA.index(r["motivo"])))
     return montar_arquivo(
         data=hoje,

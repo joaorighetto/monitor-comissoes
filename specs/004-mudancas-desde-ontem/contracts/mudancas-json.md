@@ -112,7 +112,7 @@ Uma ressalva é registrada **todo dia** em que o relator é indeterminado em alg
 
 `motivo`: "relator indeterminado ontem", "relator indeterminado hoje" ou "relator indeterminado nos dois retratos".
 
-Desde a versão 2, uma ressalva também é registrada quando a API de tramitações ainda não tem a sequência do lote de hoje para a referência do item (research R6, revisão): `motivo` "tramitações incompletas na API da Câmara". O evento do item traz as tramitações que a API já tem. Um item pode ter as duas ressalvas no mesmo dia; a ordem é por `id` e, no mesmo `id`, a de relator vem antes.
+Desde a versão 2, uma ressalva também é registrada quando a API de tramitações ainda não tem a sequência do lote de hoje para a referência do item (research R6, revisão): `motivo` "tramitações incompletas na API da Câmara". Vale só para o item que consultou as tramitações nesse dia (entrou, saiu, ou a referência ou a sequência mudou). O evento do item traz as tramitações que a API já tem; o evento `parecer` e os motivos "chegou à comissão" e "arquivado, art. 105" podem faltar. A ressalva não se repete nos dias seguintes, e o que faltava não entra depois. Um item pode ter as duas ressalvas no mesmo dia; a ordem é por `id` e, no mesmo `id`, a de relator vem antes.
 
 ## Regras de consistência (verificadas nos testes)
 
