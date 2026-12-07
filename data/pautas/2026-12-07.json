@@ -9,16 +9,16 @@
     "linha_de_base": null
   },
   "checagem": {
-    "checada_em": "2026-12-07T07:33:10-03:00",
+    "checada_em": "2026-12-07T19:09:45-03:00",
     "janela": {
       "inicio": "2026-11-30",
       "fim": "2026-12-14"
     },
     "lote": {
-      "dados_camara_em": "2026-11-11T04:31:29+00:00"
+      "dados_camara_em": "2026-12-07T04:31:36+00:00"
     },
     "inventario": {
-      "gerado_em": "2026-11-11T11:41:30-03:00"
+      "gerado_em": "2026-12-07T17:09:36-03:00"
     },
     "deputados_novo_em_exercicio": [
       {
@@ -951,7 +951,7 @@
             "resultado": null
           },
           {
-            "ordem": 8,
+            "ordem": 7,
             "titulo": "PL 4501/2023",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1050,30 +1050,6 @@
           },
           {
             "ordem": 5,
-            "titulo": "PL 5545/2020",
-            "regime": "Ordinário (Art. 151, III, RICD)",
-            "proposicao": {
-              "id": 2267363,
-              "tipo": "PL",
-              "numero": 5545,
-              "ano": 2020,
-              "identificacao": "PL 5545/2020",
-              "ementa": "Acrescenta § 11° ao Art. 26, da lei n° 9.394 de 20 de dezembro de 1996 que estabelece as diretrizes e bases da educação nacional, LDB.",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2267363"
-            },
-            "relacionada": null,
-            "relator": {
-              "id": 220533,
-              "nome": "Prof. Reginaldo Veras",
-              "partido": "PV"
-            },
-            "etiquetas": [],
-            "autoria_nao_verificada": false,
-            "leva_apensado_do_novo": [],
-            "resultado": null
-          },
-          {
-            "ordem": 6,
             "titulo": "PL 2370/2021",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1097,7 +1073,7 @@
             "resultado": null
           },
           {
-            "ordem": 7,
+            "ordem": 6,
             "titulo": "PL 2742/2022",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1121,7 +1097,7 @@
             "resultado": null
           },
           {
-            "ordem": 9,
+            "ordem": 8,
             "titulo": "PL 220/2024",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1145,7 +1121,7 @@
             "resultado": null
           },
           {
-            "ordem": 10,
+            "ordem": 9,
             "titulo": "PL 3812/2024",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1169,7 +1145,7 @@
             "resultado": null
           },
           {
-            "ordem": 11,
+            "ordem": 10,
             "titulo": "PL 657/2025",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1193,7 +1169,7 @@
             "resultado": null
           },
           {
-            "ordem": 12,
+            "ordem": 11,
             "titulo": "PL 966/2025",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1217,7 +1193,7 @@
             "resultado": null
           },
           {
-            "ordem": 13,
+            "ordem": 12,
             "titulo": "PL 3003/2025",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1241,7 +1217,7 @@
             "resultado": null
           },
           {
-            "ordem": 14,
+            "ordem": 13,
             "titulo": "PL 3672/2025",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1265,7 +1241,7 @@
             "resultado": null
           },
           {
-            "ordem": 15,
+            "ordem": 14,
             "titulo": "PL 5086/2025",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1289,7 +1265,7 @@
             "resultado": null
           },
           {
-            "ordem": 16,
+            "ordem": 15,
             "titulo": "PL 6446/2025",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1313,7 +1289,7 @@
             "resultado": null
           },
           {
-            "ordem": 17,
+            "ordem": 16,
             "titulo": "PL 496/2026",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1337,7 +1313,7 @@
             "resultado": null
           },
           {
-            "ordem": 18,
+            "ordem": 17,
             "titulo": "PL 674/2026",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1361,7 +1337,7 @@
             "resultado": null
           },
           {
-            "ordem": 19,
+            "ordem": 18,
             "titulo": "PL 1473/2026",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1385,7 +1361,7 @@
             "resultado": null
           },
           {
-            "ordem": 20,
+            "ordem": 19,
             "titulo": "PL 1744/2026",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1409,7 +1385,7 @@
             "resultado": null
           },
           {
-            "ordem": 21,
+            "ordem": 20,
             "titulo": "PL 2383/2026",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1433,7 +1409,7 @@
             "resultado": null
           },
           {
-            "ordem": 22,
+            "ordem": 21,
             "titulo": "PL 2475/2026",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1457,7 +1433,7 @@
             "resultado": null
           },
           {
-            "ordem": 23,
+            "ordem": 22,
             "titulo": "PL 2569/2026",
             "regime": "Ordinário (Art. 151, III, RICD)",
             "proposicao": {
@@ -1530,18 +1506,8 @@
             }
           },
           {
-            "chave": "p:2267363",
-            "ordem": 5,
-            "titulo": "PL 5545/2020",
-            "proposicao": {
-              "id": 2267363,
-              "identificacao": "PL 5545/2020",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2267363"
-            }
-          },
-          {
             "chave": "p:2288665",
-            "ordem": 6,
+            "ordem": 5,
             "titulo": "PL 2370/2021",
             "proposicao": {
               "id": 2288665,
@@ -1551,7 +1517,7 @@
           },
           {
             "chave": "p:2336774",
-            "ordem": 7,
+            "ordem": 6,
             "titulo": "PL 2742/2022",
             "proposicao": {
               "id": 2336774,
@@ -1561,7 +1527,7 @@
           },
           {
             "chave": "p:2388105",
-            "ordem": 8,
+            "ordem": 7,
             "titulo": "PL 4501/2023",
             "proposicao": {
               "id": 2388105,
@@ -1571,7 +1537,7 @@
           },
           {
             "chave": "p:2417656",
-            "ordem": 9,
+            "ordem": 8,
             "titulo": "PL 220/2024",
             "proposicao": {
               "id": 2417656,
@@ -1581,7 +1547,7 @@
           },
           {
             "chave": "p:2461135",
-            "ordem": 10,
+            "ordem": 9,
             "titulo": "PL 3812/2024",
             "proposicao": {
               "id": 2461135,
@@ -1591,7 +1557,7 @@
           },
           {
             "chave": "p:2485273",
-            "ordem": 11,
+            "ordem": 10,
             "titulo": "PL 657/2025",
             "proposicao": {
               "id": 2485273,
@@ -1601,7 +1567,7 @@
           },
           {
             "chave": "p:2486767",
-            "ordem": 12,
+            "ordem": 11,
             "titulo": "PL 966/2025",
             "proposicao": {
               "id": 2486767,
@@ -1611,7 +1577,7 @@
           },
           {
             "chave": "p:2527320",
-            "ordem": 13,
+            "ordem": 12,
             "titulo": "PL 3003/2025",
             "proposicao": {
               "id": 2527320,
@@ -1621,7 +1587,7 @@
           },
           {
             "chave": "p:2539206",
-            "ordem": 14,
+            "ordem": 13,
             "titulo": "PL 3672/2025",
             "proposicao": {
               "id": 2539206,
@@ -1631,7 +1597,7 @@
           },
           {
             "chave": "p:2570585",
-            "ordem": 15,
+            "ordem": 14,
             "titulo": "PL 5086/2025",
             "proposicao": {
               "id": 2570585,
@@ -1641,7 +1607,7 @@
           },
           {
             "chave": "p:2596813",
-            "ordem": 16,
+            "ordem": 15,
             "titulo": "PL 6446/2025",
             "proposicao": {
               "id": 2596813,
@@ -1651,7 +1617,7 @@
           },
           {
             "chave": "p:2602622",
-            "ordem": 17,
+            "ordem": 16,
             "titulo": "PL 496/2026",
             "proposicao": {
               "id": 2602622,
@@ -1661,7 +1627,7 @@
           },
           {
             "chave": "p:2603971",
-            "ordem": 18,
+            "ordem": 17,
             "titulo": "PL 674/2026",
             "proposicao": {
               "id": 2603971,
@@ -1671,7 +1637,7 @@
           },
           {
             "chave": "p:2612683",
-            "ordem": 19,
+            "ordem": 18,
             "titulo": "PL 1473/2026",
             "proposicao": {
               "id": 2612683,
@@ -1681,7 +1647,7 @@
           },
           {
             "chave": "p:2615126",
-            "ordem": 20,
+            "ordem": 19,
             "titulo": "PL 1744/2026",
             "proposicao": {
               "id": 2615126,
@@ -1691,7 +1657,7 @@
           },
           {
             "chave": "p:2624579",
-            "ordem": 21,
+            "ordem": 20,
             "titulo": "PL 2383/2026",
             "proposicao": {
               "id": 2624579,
@@ -1701,7 +1667,7 @@
           },
           {
             "chave": "p:2625885",
-            "ordem": 22,
+            "ordem": 21,
             "titulo": "PL 2475/2026",
             "proposicao": {
               "id": 2625885,
@@ -1711,7 +1677,7 @@
           },
           {
             "chave": "p:2627347",
-            "ordem": 23,
+            "ordem": 22,
             "titulo": "PL 2569/2026",
             "proposicao": {
               "id": 2627347,
@@ -1723,5 +1689,28 @@
       }
     ]
   },
-  "alteracoes": []
+  "alteracoes": [
+    {
+      "detectada_em": "2026-12-07T19:09:45-03:00",
+      "tipo": "item_saiu",
+      "reuniao": {
+        "id": 85605,
+        "comissao": "CE",
+        "inicio": "2026-12-09T10:00",
+        "link": "https://www.camara.leg.br/evento-legislativo/85605"
+      },
+      "item": {
+        "chave": "p:2267363",
+        "titulo": "PL 5545/2020",
+        "proposicao": {
+          "id": 2267363,
+          "identificacao": "PL 5545/2020",
+          "link": "https://www.camara.leg.br/propostas-legislativas/2267363"
+        }
+      },
+      "de": null,
+      "para": null,
+      "detalhe": null
+    }
+  ]
 }
