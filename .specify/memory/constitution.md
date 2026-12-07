@@ -39,6 +39,12 @@ regressões reais.
 Rodar o processo duas vezes no mesmo dia DEVE produzir o mesmo resultado e NÃO DEVE gerar aviso
 duplicado.
 
+*Exceção (06/12/2026):* quando a API de tramitações da Câmara ainda não mostra a sequência do lote
+do dia para um item, valem as tramitações que ela já tem e o item leva a ressalva "tramitações
+incompletas na API da Câmara". Uma reexecução no mesmo dia pode então trazer mais tramitações para
+esse item, e só para ele. Os demais itens, e todo o resto do arquivo, seguem esta regra
+(`specs/004-mudancas-desde-ontem/research.md`, R6, revisão).
+
 *Por quê:* novas tentativas e execuções manuais acontecem, e não podem mudar os dados nem repetir
 mensagens para quem lê.
 
@@ -92,4 +98,4 @@ da mesma mudança DEVE trazer a migração do código e dos testes.
 **Conformidade.** Todo plano e toda revisão de mudança DEVEM verificar a conformidade com os
 princípios. Orientação de uso no dia a dia: `CLAUDE.md`, `PRODUCT.md` e `ROADMAP.md`.
 
-**Version**: 2.0.0 | **Ratified**: 2026-10-17 | **Last Amended**: 2026-10-17
+**Version**: 2.1.0 | **Ratified**: 2026-10-17 | **Last Amended**: 2026-12-06

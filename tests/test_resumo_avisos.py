@@ -1,4 +1,4 @@
-"""Avisos de relator indeterminado e de principal não localizada (AVI, US6)."""
+"""Avisos do dia: relator indeterminado, tramitações incompletas e principal não localizada."""
 
 import json
 
@@ -125,6 +125,21 @@ def test_dois_avisos_cheios_ainda_cabem_com_eventos_sob_o_teto():
     assert "e mais" in texto.split("\n\n")[-1]
 
 
+def test_tres_avisos_cheios_dividem_o_espaco_e_cabem_com_eventos_sob_o_teto():
+    motivo = {"motivo": "tramitações incompletas na API da Câmara"}
+    ressalvas = [item(1000 + i, f"PL {i}/2024", "CE") for i in range(300)]
+    incompletas = [item(3000 + i, f"PL {i}/2023", "CE") | motivo for i in range(300)]
+    principais = [item(5000 + i, f"PL {i}/2025", "CREDN") for i in range(300)]
+    blocos = blocos_de_aviso(ressalvas + incompletas, principais, CONFIG)
+
+    texto = montar_normal(a.muitos_eventos(300), a.status_ok(), CONFIG, blocos)
+
+    assert len(blocos) == 3
+    assert sum(tamanho(b) for b in blocos) <= 2 * LIMITE_AVISO
+    assert tamanho(texto) <= LIMITE
+    assert all(bloco in texto for bloco in blocos)
+
+
 # --- ponta a ponta (T018) ----------------------------------------------------------------------
 
 
@@ -185,3 +200,19 @@ def test_atual_ausente_num_dia_normal_falha(tmp_path):
 
     with pytest.raises(FalhaDeEnvio, match="atual.json"):
         montar_mensagem_do_dia(caminhos, CONFIG, AGORA.date())
+
+
+def test_tramitacoes_incompletas_tem_bloco_proprio_entre_relator_e_principal():
+    incompleta = item(2394641, "PL 4894/2023", "CREDN") | {
+        "motivo": "tramitações incompletas na API da Câmara"
+    }
+    relator = item(1, "PL 1/2024", "CE") | {"motivo": "relator indeterminado hoje"}
+
+    blocos = blocos_de_aviso([relator, incompleta], [item(2, "PL 2/2024", "CE")], CONFIG)
+
+    assert [b.splitlines()[0] for b in blocos] == [
+        "⚠ 1 item com relator indeterminado:",
+        "⚠ 1 item com tramitações incompletas na API:",
+        "⚠ 1 item com principal não localizada:",
+    ]
+    assert "• PL 4894/2023 (CREDN)" in blocos[1]

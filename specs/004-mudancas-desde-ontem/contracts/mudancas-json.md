@@ -22,7 +22,7 @@ Um arquivo por dia de execução. `AAAA-MM-DD` é a data da execução em Brasí
 
 | Campo | Tipo | Descrição |
 |---|---|---|
-| `meta.versao_formato` | inteiro | `1`. Regra de versão (mantenedor, 18/10/2026): nenhum arquivo foi publicado nem tem consumidor, então a versão 1 ainda pode receber campos (como `comissao_de` em `situacao`). **Antes** de a AVI ou a PAG lerem o arquivo, o contrato congela; depois disso, qualquer campo novo, removido ou com outro sentido sobe a versão |
+| `meta.versao_formato` | inteiro | `2` desde 06/12/2026, quando entrou o motivo de ressalva "tramitações incompletas na API da Câmara" (research R6, revisão). A leitura aceita `1` e `2`; um arquivo da versão 1 não pode trazer esse motivo. Antes, regra de versão do mantenedor (18/10/2026): nenhum arquivo foi publicado nem tem consumidor, então a versão 1 ainda pode receber campos (como `comissao_de` em `situacao`). **Antes** de a AVI ou a PAG lerem o arquivo, o contrato congela; depois disso, qualquer campo novo, removido ou com outro sentido sobe a versão |
 | `meta.data` | texto `AAAA-MM-DD` | Data da execução (igual ao nome do arquivo) |
 | `meta.retrato` | objeto | `dia` (data de `gerado_em`, Brasília) e `dados_camara_em` (do `meta` do `atual.json` de hoje) |
 | `meta.retrato_anterior` | `null` ou objeto | Mesmos campos do retrato anterior. `null` quando não há retrato anterior. Em linha de base por formato incompatível, vem preenchido (informativo) |
@@ -111,6 +111,8 @@ Uma ressalva é registrada **todo dia** em que o relator é indeterminado em alg
 ```
 
 `motivo`: "relator indeterminado ontem", "relator indeterminado hoje" ou "relator indeterminado nos dois retratos".
+
+Desde a versão 2, uma ressalva também é registrada quando a API de tramitações ainda não tem a sequência do lote de hoje para a referência do item (research R6, revisão): `motivo` "tramitações incompletas na API da Câmara". Vale só para o item que consultou as tramitações nesse dia (entrou, saiu, ou a referência ou a sequência mudou). O evento do item traz as tramitações que a API já tem; o evento `parecer` e os motivos "chegou à comissão" e "arquivado, art. 105" podem faltar. A ressalva não se repete nos dias seguintes, e o que faltava não entra depois. Um item pode ter as duas ressalvas no mesmo dia; a ordem é por `id` e, no mesmo `id`, a de relator vem antes.
 
 ## Regras de consistência (verificadas nos testes)
 

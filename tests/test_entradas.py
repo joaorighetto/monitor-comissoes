@@ -74,11 +74,21 @@ def test_mudancas_que_nao_sao_objeto_falham(tmp_path):
 
 def test_versao_de_formato_desconhecida_falha_antes_de_ler_o_resto(tmp_path):
     documento = a.completo()
-    documento["meta"]["versao_formato"] = 2
+    documento["meta"]["versao_formato"] = 99
     documento["eventos"] = "outra forma"
 
-    with pytest.raises(FalhaDeEnvio, match="versao_formato 2"):
+    with pytest.raises(FalhaDeEnvio, match="versao_formato 99"):
         ler_mudancas(gravar(tmp_path, "m.json", documento), a.status_ok())
+
+
+def test_arquivo_da_versao_1_continua_valido(tmp_path):
+    # Os arquivos de antes de 06/12/2026 (versão 1) seguem no histórico e continuam legíveis.
+    documento = a.completo()
+    documento["meta"]["versao_formato"] = 1
+
+    lido = ler_mudancas(gravar(tmp_path, "m.json", documento), a.status_ok())
+
+    assert lido["meta"]["versao_formato"] == 1
 
 
 def test_data_do_arquivo_diferente_da_do_status_falha(tmp_path):

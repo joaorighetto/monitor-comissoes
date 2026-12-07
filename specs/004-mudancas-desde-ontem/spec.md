@@ -117,7 +117,7 @@ Se a comparação não puder ser feita com segurança, a execução inteira falh
 
 1. **Dado** que a API de tramitações falha (rede, status HTTP, resposta malformada ou incompleta) ao buscar as tramitações do intervalo, **Quando** o comando roda, **Então** ele sai com erro dizendo o motivo, e o `atual.json`, o `anterior.json` e a pasta `data/mudancas/` ficam como estavam.
 2. **Dado** que o retrato anterior existe, mas está corrompido ou fora do contrato (JSON inválido, campos exigidos ausentes, tipos errados), **Quando** o comando roda, **Então** ele sai com erro dizendo qual retrato e por quê. Um retrato corrompido **não** vira linha de base em silêncio.
-3. **Dado** que as tramitações do intervalo não trazem a sequência esperada (a sequência do retrato de hoje não existe, ou a do retrato anterior é maior que a de hoje), **Quando** o comando roda, **Então** ele sai com erro dizendo a incoerência.
+3. **Dado** que a sequência do retrato anterior é maior que a de hoje para a mesma referência, **Quando** o comando roda, **Então** ele sai com erro dizendo a incoerência. Se só a sequência de hoje não existe na resposta, a execução segue com as tramitações que a API já tem e o item ganha a ressalva "tramitações incompletas na API da Câmara" (revisão, 06/12/2026; PRODUCT.md, §5.6).
 4. **Dado** que a coleta falha antes da comparação, **Quando** o comando roda, **Então** nenhum arquivo de mudanças é gravado e o último bom permanece (PRODUCT.md, D10).
 5. **Dado** uma execução que grava o `atual.json` novo, **Quando** ela termina sem erro, **Então** o arquivo de mudanças do dia também foi gravado. Não existe `atual.json` novo sem o arquivo de mudanças correspondente, nem o contrário.
 
