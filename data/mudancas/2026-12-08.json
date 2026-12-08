@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "versao_formato": 2,
+    "data": "2026-12-08",
+    "retrato": {
+      "dia": "2026-12-08",
+      "dados_camara_em": "2026-12-08T04:31:43+00:00"
+    },
+    "retrato_anterior": {
+      "dia": "2026-12-07",
+      "dados_camara_em": "2026-12-07T04:31:36+00:00"
+    },
+    "linha_de_base": null,
+    "total_eventos": 0,
+    "total_por_tipo": {
+      "entrou": 0,
+      "saiu": 0,
+      "situacao": 0,
+      "relator": 0,
+      "parecer": 0,
+      "etiquetas": 0
+    }
+  },
+  "eventos": [],
+  "ressalvas": []
+}
