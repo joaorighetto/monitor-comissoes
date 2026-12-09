@@ -9,7 +9,7 @@
     "linha_de_base": null
   },
   "checagem": {
-    "checada_em": "2026-12-09T00:45:00-03:00",
+    "checada_em": "2026-12-09T10:41:16-03:00",
     "janela": {
       "inicio": "2026-12-02",
       "fim": "2026-12-16"
@@ -898,383 +898,11 @@
         ]
       },
       {
-        "id": 85567,
-        "comissao": "CREDN",
-        "inicio": "2026-12-09T09:00",
-        "situacao": "convocada",
-        "situacao_camara": "Convocada",
-        "link": "https://www.camara.leg.br/evento-legislativo/85567",
-        "vista_desde": "2026-12-08T03:05:58-03:00",
-        "itens": [
-          {
-            "ordem": 9,
-            "titulo": "MSC 609/2026",
-            "regime": "Prioridade (Art. 151, II, RICD)",
-            "proposicao": {
-              "id": 2640458,
-              "tipo": "MSC",
-              "numero": 609,
-              "ano": 2026,
-              "identificacao": "MSC 609/2026",
-              "ementa": "Submete à consideração do Congresso Nacional o texto do Acordo sobre Serviços Aéreos entre a República Federativa do Brasil e a República da Eslovênia\", assinado em Brasília, no dia 4 de julho de 2024.",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2640458"
-            },
-            "relacionada": null,
-            "relator": {
-              "id": 220611,
-              "nome": "General Pazuello",
-              "partido": "PL"
-            },
-            "etiquetas": [],
-            "autoria_nao_verificada": false,
-            "leva_apensado_do_novo": [],
-            "resultado": null
-          },
-          {
-            "ordem": 10,
-            "titulo": "MSC 791/2026",
-            "regime": "Prioridade (Art. 151, II, RICD)",
-            "proposicao": {
-              "id": 2647233,
-              "tipo": "MSC",
-              "numero": 791,
-              "ano": 2026,
-              "identificacao": "MSC 791/2026",
-              "ementa": "Submete à consideração do Congresso Nacional o texto do “Acordo de Cooperação e Facilitação de Investimentos entre a República Federativa do Brasil e a República do Panamá”, assinado na Cidade do Panamá, em 28 de janeiro de 2026.",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2647233"
-            },
-            "relacionada": null,
-            "relator": {
-              "id": 204526,
-              "nome": "Luiz Philippe de Orleans e Bragança",
-              "partido": "PL"
-            },
-            "etiquetas": [],
-            "autoria_nao_verificada": false,
-            "leva_apensado_do_novo": [],
-            "resultado": null
-          },
-          {
-            "ordem": 11,
-            "titulo": "PL 59/2026",
-            "regime": "Ordinário (Art. 151, III, RICD)",
-            "proposicao": {
-              "id": 2600110,
-              "tipo": "PL",
-              "numero": 59,
-              "ano": 2026,
-              "identificacao": "PL 59/2026",
-              "ementa": "Dispõe sobre medidas de incentivo e fortalecimento da indústria têxtil e de confecção de interesse da defesa nacional, altera a Lei nº 12.598, de 21 de março de 2012, e dá outras providências.",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2600110"
-            },
-            "relacionada": null,
-            "relator": {
-              "id": 204526,
-              "nome": "Luiz Philippe de Orleans e Bragança",
-              "partido": "PL"
-            },
-            "etiquetas": [],
-            "autoria_nao_verificada": false,
-            "leva_apensado_do_novo": [],
-            "resultado": null
-          },
-          {
-            "ordem": 12,
-            "titulo": "PL 1348/2019",
-            "regime": "Ordinário (Art. 151, III, RICD)",
-            "proposicao": {
-              "id": 2193594,
-              "tipo": "PL",
-              "numero": 1348,
-              "ano": 2019,
-              "identificacao": "PL 1348/2019",
-              "ementa": "Dispõe sobre a escolta durante o transporte de explosivos, bem como o controle dos estoques de explosivos.",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2193594"
-            },
-            "relacionada": null,
-            "relator": {
-              "id": 220611,
-              "nome": "General Pazuello",
-              "partido": "PL"
-            },
-            "etiquetas": [],
-            "autoria_nao_verificada": false,
-            "leva_apensado_do_novo": [],
-            "resultado": null
-          },
-          {
-            "ordem": 13,
-            "titulo": "PL 1350/2021",
-            "regime": "Ordinário (Art. 151, III, RICD)",
-            "proposicao": {
-              "id": 2277795,
-              "tipo": "PL",
-              "numero": 1350,
-              "ano": 2021,
-              "identificacao": "PL 1350/2021",
-              "ementa": "Estabelece obrigatoriedade de cumprimento de quarentena e realização de exames diagnósticos por viajantes quando da entrada em território brasileiro, enquanto durar Emergência em Saúde Pública de importância Internacional (ESPII) em decorrência da Infecção Humana pelo Novo Coronavírus, alterando a Lei nº 13.445, de 24 de maio de 2017 (Lei de Migração).",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2277795"
-            },
-            "relacionada": null,
-            "relator": {
-              "id": 220611,
-              "nome": "General Pazuello",
-              "partido": "PL"
-            },
-            "etiquetas": [],
-            "autoria_nao_verificada": false,
-            "leva_apensado_do_novo": [],
-            "resultado": null
-          },
-          {
-            "ordem": 14,
-            "titulo": "PL 2141/2024",
-            "regime": "Ordinário (Art. 151, III, RICD)",
-            "proposicao": {
-              "id": 2437299,
-              "tipo": "PL",
-              "numero": 2141,
-              "ano": 2024,
-              "identificacao": "PL 2141/2024",
-              "ementa": "Dispõe sobre a criação de um protocolo nacional para abrigos emergenciais de refugiados, incluindo refugiados domésticos.",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2437299"
-            },
-            "relacionada": null,
-            "relator": {
-              "id": 220611,
-              "nome": "General Pazuello",
-              "partido": "PL"
-            },
-            "etiquetas": [],
-            "autoria_nao_verificada": false,
-            "leva_apensado_do_novo": [],
-            "resultado": null
-          },
-          {
-            "ordem": 15,
-            "titulo": "PL 3064/2025",
-            "regime": "Ordinário (Art. 151, III, RICD)",
-            "proposicao": {
-              "id": 2528424,
-              "tipo": "PL",
-              "numero": 3064,
-              "ano": 2025,
-              "identificacao": "PL 3064/2025",
-              "ementa": "Dispõe sobre medidas de proteção consular e segurança para cidadãos brasileiros que viajem ao exterior para a prática de esportes ou atividades de risco elevado; institui o Cadastro Nacional de Viagens de Risco (CNVR); trata do desenvolvimento de aplicativo com funcionalidade de alerta emergencial; autoriza a atuação coordenada entre os postos consulares e o Ministério das Relações Exteriores; e prevê mecanismos de assistência em casos de falecimento ou hospitalização grave de nacionais em situação de vulnerabilidade econômica",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2528424"
-            },
-            "relacionada": null,
-            "relator": {
-              "id": 220611,
-              "nome": "General Pazuello",
-              "partido": "PL"
-            },
-            "etiquetas": [],
-            "autoria_nao_verificada": false,
-            "leva_apensado_do_novo": [],
-            "resultado": null
-          },
-          {
-            "ordem": 16,
-            "titulo": "PL 2741/2025",
-            "regime": "Ordinário (Art. 151, III, RICD)",
-            "proposicao": {
-              "id": 2520942,
-              "tipo": "PL",
-              "numero": 2741,
-              "ano": 2025,
-              "identificacao": "PL 2741/2025",
-              "ementa": "Altera a Lei 6.923/81, para assegurar a possibilidade de sacerdotes de religiões não cristãs integrarem o Serviço de Assistência Religiosa nas Forças Armadas.",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2520942"
-            },
-            "relacionada": null,
-            "relator": {
-              "id": 213762,
-              "nome": "Carla Dickson",
-              "partido": null
-            },
-            "etiquetas": [],
-            "autoria_nao_verificada": false,
-            "leva_apensado_do_novo": [],
-            "resultado": null
-          }
-        ],
-        "requerimentos": {
-          "total": 7,
-          "listados": []
-        },
-        "outros": {
-          "total": 1
-        },
-        "pauta": [
-          {
-            "chave": "p:2661577",
-            "ordem": 1,
-            "titulo": "REL 2/2026 CREDN",
-            "proposicao": {
-              "id": 2661577,
-              "identificacao": "REL 2/2026",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2661577"
-            }
-          },
-          {
-            "chave": "p:2635492",
-            "ordem": 2,
-            "titulo": "REQ 92/2026 CREDN",
-            "proposicao": {
-              "id": 2635492,
-              "identificacao": "REQ 92/2026",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2635492"
-            }
-          },
-          {
-            "chave": "p:2659423",
-            "ordem": 3,
-            "titulo": "REQ 132/2026 CREDN",
-            "proposicao": {
-              "id": 2659423,
-              "identificacao": "REQ 132/2026",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2659423"
-            }
-          },
-          {
-            "chave": "p:2660495",
-            "ordem": 4,
-            "titulo": "REQ 133/2026 CREDN",
-            "proposicao": {
-              "id": 2660495,
-              "identificacao": "REQ 133/2026",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2660495"
-            }
-          },
-          {
-            "chave": "p:2660496",
-            "ordem": 5,
-            "titulo": "REQ 134/2026 CREDN",
-            "proposicao": {
-              "id": 2660496,
-              "identificacao": "REQ 134/2026",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2660496"
-            }
-          },
-          {
-            "chave": "p:2660497",
-            "ordem": 6,
-            "titulo": "REQ 135/2026 CREDN",
-            "proposicao": {
-              "id": 2660497,
-              "identificacao": "REQ 135/2026",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2660497"
-            }
-          },
-          {
-            "chave": "p:2660652",
-            "ordem": 7,
-            "titulo": "REQ 136/2026 CREDN",
-            "proposicao": {
-              "id": 2660652,
-              "identificacao": "REQ 136/2026",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2660652"
-            }
-          },
-          {
-            "chave": "p:2660696",
-            "ordem": 8,
-            "titulo": "REQ 137/2026 CREDN",
-            "proposicao": {
-              "id": 2660696,
-              "identificacao": "REQ 137/2026",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2660696"
-            }
-          },
-          {
-            "chave": "p:2640458",
-            "ordem": 9,
-            "titulo": "MSC 609/2026",
-            "proposicao": {
-              "id": 2640458,
-              "identificacao": "MSC 609/2026",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2640458"
-            }
-          },
-          {
-            "chave": "p:2647233",
-            "ordem": 10,
-            "titulo": "MSC 791/2026",
-            "proposicao": {
-              "id": 2647233,
-              "identificacao": "MSC 791/2026",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2647233"
-            }
-          },
-          {
-            "chave": "p:2600110",
-            "ordem": 11,
-            "titulo": "PL 59/2026",
-            "proposicao": {
-              "id": 2600110,
-              "identificacao": "PL 59/2026",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2600110"
-            }
-          },
-          {
-            "chave": "p:2193594",
-            "ordem": 12,
-            "titulo": "PL 1348/2019",
-            "proposicao": {
-              "id": 2193594,
-              "identificacao": "PL 1348/2019",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2193594"
-            }
-          },
-          {
-            "chave": "p:2277795",
-            "ordem": 13,
-            "titulo": "PL 1350/2021",
-            "proposicao": {
-              "id": 2277795,
-              "identificacao": "PL 1350/2021",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2277795"
-            }
-          },
-          {
-            "chave": "p:2437299",
-            "ordem": 14,
-            "titulo": "PL 2141/2024",
-            "proposicao": {
-              "id": 2437299,
-              "identificacao": "PL 2141/2024",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2437299"
-            }
-          },
-          {
-            "chave": "p:2528424",
-            "ordem": 15,
-            "titulo": "PL 3064/2025",
-            "proposicao": {
-              "id": 2528424,
-              "identificacao": "PL 3064/2025",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2528424"
-            }
-          },
-          {
-            "chave": "p:2520942",
-            "ordem": 16,
-            "titulo": "PL 2741/2025",
-            "proposicao": {
-              "id": 2520942,
-              "identificacao": "PL 2741/2025",
-              "link": "https://www.camara.leg.br/propostas-legislativas/2520942"
-            }
-          }
-        ]
-      },
-      {
         "id": 85605,
         "comissao": "CE",
-        "inicio": "2026-12-09T10:00",
-        "situacao": "convocada",
-        "situacao_camara": "Convocada",
+        "inicio": "2026-12-09T10:12",
+        "situacao": "outra",
+        "situacao_camara": "Em Andamento",
         "link": "https://www.camara.leg.br/evento-legislativo/85605",
         "vista_desde": "2026-12-04T21:57:42-03:00",
         "itens": [
@@ -2037,6 +1665,378 @@
               "id": 2627347,
               "identificacao": "PL 2569/2026",
               "link": "https://www.camara.leg.br/propostas-legislativas/2627347"
+            }
+          }
+        ]
+      },
+      {
+        "id": 85567,
+        "comissao": "CREDN",
+        "inicio": "2026-12-09T10:29",
+        "situacao": "outra",
+        "situacao_camara": "Em Andamento",
+        "link": "https://www.camara.leg.br/evento-legislativo/85567",
+        "vista_desde": "2026-12-08T03:05:58-03:00",
+        "itens": [
+          {
+            "ordem": 9,
+            "titulo": "MSC 609/2026",
+            "regime": "Prioridade (Art. 151, II, RICD)",
+            "proposicao": {
+              "id": 2640458,
+              "tipo": "MSC",
+              "numero": 609,
+              "ano": 2026,
+              "identificacao": "MSC 609/2026",
+              "ementa": "Submete à consideração do Congresso Nacional o texto do Acordo sobre Serviços Aéreos entre a República Federativa do Brasil e a República da Eslovênia\", assinado em Brasília, no dia 4 de julho de 2024.",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2640458"
+            },
+            "relacionada": null,
+            "relator": {
+              "id": 220611,
+              "nome": "General Pazuello",
+              "partido": "PL"
+            },
+            "etiquetas": [],
+            "autoria_nao_verificada": false,
+            "leva_apensado_do_novo": [],
+            "resultado": null
+          },
+          {
+            "ordem": 10,
+            "titulo": "MSC 791/2026",
+            "regime": "Prioridade (Art. 151, II, RICD)",
+            "proposicao": {
+              "id": 2647233,
+              "tipo": "MSC",
+              "numero": 791,
+              "ano": 2026,
+              "identificacao": "MSC 791/2026",
+              "ementa": "Submete à consideração do Congresso Nacional o texto do “Acordo de Cooperação e Facilitação de Investimentos entre a República Federativa do Brasil e a República do Panamá”, assinado na Cidade do Panamá, em 28 de janeiro de 2026.",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2647233"
+            },
+            "relacionada": null,
+            "relator": {
+              "id": 204526,
+              "nome": "Luiz Philippe de Orleans e Bragança",
+              "partido": "PL"
+            },
+            "etiquetas": [],
+            "autoria_nao_verificada": false,
+            "leva_apensado_do_novo": [],
+            "resultado": null
+          },
+          {
+            "ordem": 11,
+            "titulo": "PL 59/2026",
+            "regime": "Ordinário (Art. 151, III, RICD)",
+            "proposicao": {
+              "id": 2600110,
+              "tipo": "PL",
+              "numero": 59,
+              "ano": 2026,
+              "identificacao": "PL 59/2026",
+              "ementa": "Dispõe sobre medidas de incentivo e fortalecimento da indústria têxtil e de confecção de interesse da defesa nacional, altera a Lei nº 12.598, de 21 de março de 2012, e dá outras providências.",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2600110"
+            },
+            "relacionada": null,
+            "relator": {
+              "id": 204526,
+              "nome": "Luiz Philippe de Orleans e Bragança",
+              "partido": "PL"
+            },
+            "etiquetas": [],
+            "autoria_nao_verificada": false,
+            "leva_apensado_do_novo": [],
+            "resultado": null
+          },
+          {
+            "ordem": 12,
+            "titulo": "PL 1348/2019",
+            "regime": "Ordinário (Art. 151, III, RICD)",
+            "proposicao": {
+              "id": 2193594,
+              "tipo": "PL",
+              "numero": 1348,
+              "ano": 2019,
+              "identificacao": "PL 1348/2019",
+              "ementa": "Dispõe sobre a escolta durante o transporte de explosivos, bem como o controle dos estoques de explosivos.",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2193594"
+            },
+            "relacionada": null,
+            "relator": {
+              "id": 220611,
+              "nome": "General Pazuello",
+              "partido": "PL"
+            },
+            "etiquetas": [],
+            "autoria_nao_verificada": false,
+            "leva_apensado_do_novo": [],
+            "resultado": null
+          },
+          {
+            "ordem": 13,
+            "titulo": "PL 1350/2021",
+            "regime": "Ordinário (Art. 151, III, RICD)",
+            "proposicao": {
+              "id": 2277795,
+              "tipo": "PL",
+              "numero": 1350,
+              "ano": 2021,
+              "identificacao": "PL 1350/2021",
+              "ementa": "Estabelece obrigatoriedade de cumprimento de quarentena e realização de exames diagnósticos por viajantes quando da entrada em território brasileiro, enquanto durar Emergência em Saúde Pública de importância Internacional (ESPII) em decorrência da Infecção Humana pelo Novo Coronavírus, alterando a Lei nº 13.445, de 24 de maio de 2017 (Lei de Migração).",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2277795"
+            },
+            "relacionada": null,
+            "relator": {
+              "id": 220611,
+              "nome": "General Pazuello",
+              "partido": "PL"
+            },
+            "etiquetas": [],
+            "autoria_nao_verificada": false,
+            "leva_apensado_do_novo": [],
+            "resultado": null
+          },
+          {
+            "ordem": 14,
+            "titulo": "PL 2141/2024",
+            "regime": "Ordinário (Art. 151, III, RICD)",
+            "proposicao": {
+              "id": 2437299,
+              "tipo": "PL",
+              "numero": 2141,
+              "ano": 2024,
+              "identificacao": "PL 2141/2024",
+              "ementa": "Dispõe sobre a criação de um protocolo nacional para abrigos emergenciais de refugiados, incluindo refugiados domésticos.",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2437299"
+            },
+            "relacionada": null,
+            "relator": {
+              "id": 220611,
+              "nome": "General Pazuello",
+              "partido": "PL"
+            },
+            "etiquetas": [],
+            "autoria_nao_verificada": false,
+            "leva_apensado_do_novo": [],
+            "resultado": null
+          },
+          {
+            "ordem": 15,
+            "titulo": "PL 3064/2025",
+            "regime": "Ordinário (Art. 151, III, RICD)",
+            "proposicao": {
+              "id": 2528424,
+              "tipo": "PL",
+              "numero": 3064,
+              "ano": 2025,
+              "identificacao": "PL 3064/2025",
+              "ementa": "Dispõe sobre medidas de proteção consular e segurança para cidadãos brasileiros que viajem ao exterior para a prática de esportes ou atividades de risco elevado; institui o Cadastro Nacional de Viagens de Risco (CNVR); trata do desenvolvimento de aplicativo com funcionalidade de alerta emergencial; autoriza a atuação coordenada entre os postos consulares e o Ministério das Relações Exteriores; e prevê mecanismos de assistência em casos de falecimento ou hospitalização grave de nacionais em situação de vulnerabilidade econômica",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2528424"
+            },
+            "relacionada": null,
+            "relator": {
+              "id": 220611,
+              "nome": "General Pazuello",
+              "partido": "PL"
+            },
+            "etiquetas": [],
+            "autoria_nao_verificada": false,
+            "leva_apensado_do_novo": [],
+            "resultado": null
+          },
+          {
+            "ordem": 16,
+            "titulo": "PL 2741/2025",
+            "regime": "Ordinário (Art. 151, III, RICD)",
+            "proposicao": {
+              "id": 2520942,
+              "tipo": "PL",
+              "numero": 2741,
+              "ano": 2025,
+              "identificacao": "PL 2741/2025",
+              "ementa": "Altera a Lei 6.923/81, para assegurar a possibilidade de sacerdotes de religiões não cristãs integrarem o Serviço de Assistência Religiosa nas Forças Armadas.",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2520942"
+            },
+            "relacionada": null,
+            "relator": {
+              "id": 213762,
+              "nome": "Carla Dickson",
+              "partido": null
+            },
+            "etiquetas": [],
+            "autoria_nao_verificada": false,
+            "leva_apensado_do_novo": [],
+            "resultado": null
+          }
+        ],
+        "requerimentos": {
+          "total": 7,
+          "listados": []
+        },
+        "outros": {
+          "total": 1
+        },
+        "pauta": [
+          {
+            "chave": "p:2661577",
+            "ordem": 1,
+            "titulo": "REL 2/2026 CREDN",
+            "proposicao": {
+              "id": 2661577,
+              "identificacao": "REL 2/2026",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2661577"
+            }
+          },
+          {
+            "chave": "p:2635492",
+            "ordem": 2,
+            "titulo": "REQ 92/2026 CREDN",
+            "proposicao": {
+              "id": 2635492,
+              "identificacao": "REQ 92/2026",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2635492"
+            }
+          },
+          {
+            "chave": "p:2659423",
+            "ordem": 3,
+            "titulo": "REQ 132/2026 CREDN",
+            "proposicao": {
+              "id": 2659423,
+              "identificacao": "REQ 132/2026",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2659423"
+            }
+          },
+          {
+            "chave": "p:2660495",
+            "ordem": 4,
+            "titulo": "REQ 133/2026 CREDN",
+            "proposicao": {
+              "id": 2660495,
+              "identificacao": "REQ 133/2026",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2660495"
+            }
+          },
+          {
+            "chave": "p:2660496",
+            "ordem": 5,
+            "titulo": "REQ 134/2026 CREDN",
+            "proposicao": {
+              "id": 2660496,
+              "identificacao": "REQ 134/2026",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2660496"
+            }
+          },
+          {
+            "chave": "p:2660497",
+            "ordem": 6,
+            "titulo": "REQ 135/2026 CREDN",
+            "proposicao": {
+              "id": 2660497,
+              "identificacao": "REQ 135/2026",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2660497"
+            }
+          },
+          {
+            "chave": "p:2660652",
+            "ordem": 7,
+            "titulo": "REQ 136/2026 CREDN",
+            "proposicao": {
+              "id": 2660652,
+              "identificacao": "REQ 136/2026",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2660652"
+            }
+          },
+          {
+            "chave": "p:2660696",
+            "ordem": 8,
+            "titulo": "REQ 137/2026 CREDN",
+            "proposicao": {
+              "id": 2660696,
+              "identificacao": "REQ 137/2026",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2660696"
+            }
+          },
+          {
+            "chave": "p:2640458",
+            "ordem": 9,
+            "titulo": "MSC 609/2026",
+            "proposicao": {
+              "id": 2640458,
+              "identificacao": "MSC 609/2026",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2640458"
+            }
+          },
+          {
+            "chave": "p:2647233",
+            "ordem": 10,
+            "titulo": "MSC 791/2026",
+            "proposicao": {
+              "id": 2647233,
+              "identificacao": "MSC 791/2026",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2647233"
+            }
+          },
+          {
+            "chave": "p:2600110",
+            "ordem": 11,
+            "titulo": "PL 59/2026",
+            "proposicao": {
+              "id": 2600110,
+              "identificacao": "PL 59/2026",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2600110"
+            }
+          },
+          {
+            "chave": "p:2193594",
+            "ordem": 12,
+            "titulo": "PL 1348/2019",
+            "proposicao": {
+              "id": 2193594,
+              "identificacao": "PL 1348/2019",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2193594"
+            }
+          },
+          {
+            "chave": "p:2277795",
+            "ordem": 13,
+            "titulo": "PL 1350/2021",
+            "proposicao": {
+              "id": 2277795,
+              "identificacao": "PL 1350/2021",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2277795"
+            }
+          },
+          {
+            "chave": "p:2437299",
+            "ordem": 14,
+            "titulo": "PL 2141/2024",
+            "proposicao": {
+              "id": 2437299,
+              "identificacao": "PL 2141/2024",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2437299"
+            }
+          },
+          {
+            "chave": "p:2528424",
+            "ordem": 15,
+            "titulo": "PL 3064/2025",
+            "proposicao": {
+              "id": 2528424,
+              "identificacao": "PL 3064/2025",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2528424"
+            }
+          },
+          {
+            "chave": "p:2520942",
+            "ordem": 16,
+            "titulo": "PL 2741/2025",
+            "proposicao": {
+              "id": 2520942,
+              "identificacao": "PL 2741/2025",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2520942"
             }
           }
         ]
