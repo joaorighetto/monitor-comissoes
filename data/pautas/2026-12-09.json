@@ -9,16 +9,16 @@
     "linha_de_base": null
   },
   "checagem": {
-    "checada_em": "2026-12-09T10:41:16-03:00",
+    "checada_em": "2026-12-09T20:43:16-03:00",
     "janela": {
       "inicio": "2026-12-02",
       "fim": "2026-12-16"
     },
     "lote": {
-      "dados_camara_em": "2026-12-08T04:31:43+00:00"
+      "dados_camara_em": "2026-12-09T04:31:36+00:00"
     },
     "inventario": {
-      "gerado_em": "2026-12-08T16:00:05-03:00"
+      "gerado_em": "2026-12-09T18:39:08-03:00"
     },
     "deputados_novo_em_exercicio": [
       {
@@ -901,8 +901,8 @@
         "id": 85605,
         "comissao": "CE",
         "inicio": "2026-12-09T10:12",
-        "situacao": "outra",
-        "situacao_camara": "Em Andamento",
+        "situacao": "realizada",
+        "situacao_camara": "Encerrada (Final)",
         "link": "https://www.camara.leg.br/evento-legislativo/85605",
         "vista_desde": "2026-12-04T21:57:42-03:00",
         "itens": [
@@ -930,7 +930,10 @@
             ],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 7,
@@ -956,7 +959,10 @@
             ],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer do Relator, Deputado Luiz Lima (Novo-RJ), pelo Deputado Ismael (PL-SC) Iniciada a Discussão. Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer do Relator, Deputado Luiz Lima (Novo-RJ)"
+            }
           },
           {
             "ordem": 1,
@@ -980,7 +986,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer da Relatora, Deputada Lídice da Mata (PSB-BA), pelo Deputado Tarcísio Motta (PSOL-RJ). Iniciada a Discussão. Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer da Relatora, Deputada Lídice da Mata (PSB-BA)"
+            }
           },
           {
             "ordem": 3,
@@ -1004,7 +1013,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 4,
@@ -1028,7 +1040,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 5,
@@ -1052,7 +1067,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer do Relator, Deputado Sidney Leite (PSD-AM), pelo Deputado Ismael (PL-SC) Iniciada a Discussão. Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer do Relator, Deputado Sidney Leite (PSD-AM)"
+            }
           },
           {
             "ordem": 6,
@@ -1076,7 +1094,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 8,
@@ -1100,7 +1121,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer pelo Relator, Deputado Daniel Barbosa (PP-AL) Iniciada a Discussão. Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer do Relator, Deputado Daniel Barbosa (PP-AL)."
+            }
           },
           {
             "ordem": 9,
@@ -1124,12 +1148,15 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer da Relatora, Deputada Silvia Cristina (PP-RO), pelo Deputado Zeca Dirceu (PT-PR). Iniciada a Discussão. Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer da Relatora, Silvia Cristina (PP-RO)"
+            }
           },
           {
             "ordem": 10,
             "titulo": "PL 657/2025",
-            "regime": "Ordinário (Art. 151, III, RICD)",
+            "regime": "Urgência (Art. 155, RICD)",
             "proposicao": {
               "id": 2485273,
               "tipo": "PL",
@@ -1148,7 +1175,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 11,
@@ -1172,7 +1202,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer da Relatora, Deputada Antônia Lúcia (MDB-AC), pelo Deputado Tadeu Veneri (PT-PR) Iniciada a Discussão. Discutiu a Matéria a Deputada Professora Luciene Cavalcante (PSOL/SP). Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer da Relatora, Deputada Antônia Lúcia (MDB-AC)"
+            }
           },
           {
             "ordem": 12,
@@ -1196,7 +1229,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer pelo Relator, Deputado Tarcísio Motta (PSOL-RJ). Iniciada a Discussão. Discutiu a Matéria a Deputada Professora Luciene Cavalcante (PSOL/SP). Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer do Relator, Deputado Tarcísio Motta (PSOL-RJ)"
+            }
           },
           {
             "ordem": 13,
@@ -1220,7 +1256,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 14,
@@ -1244,7 +1283,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 15,
@@ -1268,7 +1310,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer da Relatora, Deputada Antônia Lúcia (MDB-AC), pelo Deputado Tarcísio Motta (PSOL-RJ) Iniciada a Discussão. Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer da Relatora, Deputada Antônia Lúcia (MDB-AC)"
+            }
           },
           {
             "ordem": 16,
@@ -1292,7 +1337,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 17,
@@ -1316,7 +1364,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 18,
@@ -1340,7 +1391,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 19,
@@ -1364,7 +1418,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 20,
@@ -1388,7 +1445,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Dispensada a leitura do Parecer, por solicitação da Relatora, Deputada Nely Aquino (Podemos -MG) Iniciada a Discussão. Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer da Relatora, Nely Aquino (Podemos-MG)"
+            }
           },
           {
             "ordem": 21,
@@ -1412,7 +1472,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer do Relator, Deputado Júlio César Ribeiro (Republicanos-DF), pelo(a) Deputado Cabo Gilberto Silva (PL-PB) Iniciada a Discussão. Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer do Relator, Deputado Júlio César Ribeiro (Republicanos-DF)"
+            }
           },
           {
             "ordem": 22,
@@ -1436,7 +1499,37 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
+          },
+          {
+            "ordem": 23,
+            "titulo": "PL 3674/2025",
+            "regime": "Ordinário (Art. 151, III, RICD)",
+            "proposicao": {
+              "id": 2539230,
+              "tipo": "PL",
+              "numero": 3674,
+              "ano": 2025,
+              "identificacao": "PL 3674/2025",
+              "ementa": "Altera o art. 2º, §§ 1º e 2º, da Lei 11.738, de 16 de julho de 2008, que instituiu o piso salarial profissional nacional para os profissionais do magistério público da educação básica, para reduzir a jornada máxima para trinta horas semanais.",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2539230"
+            },
+            "relacionada": null,
+            "relator": {
+              "id": 104552,
+              "nome": "Socorro Neri",
+              "partido": "PP"
+            },
+            "etiquetas": [],
+            "autoria_nao_verificada": false,
+            "leva_apensado_do_novo": [],
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Lido o Parecer pela Relatora, Deputada Socorro Neri (PP-AC) Iniciada a Discussão. Encerrada a Discussão. Iniciada a Votação da Matéria. Aprovado o Parecer da Relatora, Deputada Socorro Neri (PP-AC) Usou da palavra a Deputada Professora Luciene Cavalcante (PSOL/SP)."
+            }
           }
         ],
         "requerimentos": {
@@ -1666,6 +1759,16 @@
               "identificacao": "PL 2569/2026",
               "link": "https://www.camara.leg.br/propostas-legislativas/2627347"
             }
+          },
+          {
+            "chave": "p:2539230",
+            "ordem": 23,
+            "titulo": "PL 3674/2025",
+            "proposicao": {
+              "id": 2539230,
+              "identificacao": "PL 3674/2025",
+              "link": "https://www.camara.leg.br/propostas-legislativas/2539230"
+            }
           }
         ]
       },
@@ -1673,8 +1776,8 @@
         "id": 85567,
         "comissao": "CREDN",
         "inicio": "2026-12-09T10:29",
-        "situacao": "outra",
-        "situacao_camara": "Em Andamento",
+        "situacao": "realizada",
+        "situacao_camara": "Encerrada (Final)",
         "link": "https://www.camara.leg.br/evento-legislativo/85567",
         "vista_desde": "2026-12-08T03:05:58-03:00",
         "itens": [
@@ -1700,7 +1803,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Aprovado o Parecer."
+            }
           },
           {
             "ordem": 10,
@@ -1724,7 +1830,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Aprovado o Parecer."
+            }
           },
           {
             "ordem": 11,
@@ -1748,7 +1857,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Aprovado o Parecer."
+            }
           },
           {
             "ordem": 12,
@@ -1772,7 +1884,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Aprovado o Parecer."
+            }
           },
           {
             "ordem": 13,
@@ -1796,7 +1911,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 14,
@@ -1820,7 +1938,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "aprovado",
+              "texto": "Aprovado o Parecer."
+            }
           },
           {
             "ordem": 15,
@@ -1844,7 +1965,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           },
           {
             "ordem": 16,
@@ -1868,7 +1992,10 @@
             "etiquetas": [],
             "autoria_nao_verificada": false,
             "leva_apensado_do_novo": [],
-            "resultado": null
+            "resultado": {
+              "rotulo": "retirado de pauta",
+              "texto": "Retirado de pauta, por acordo."
+            }
           }
         ],
         "requerimentos": {
