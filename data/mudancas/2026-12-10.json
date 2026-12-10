@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "versao_formato": 2,
+    "data": "2026-12-10",
+    "retrato": {
+      "dia": "2026-12-10",
+      "dados_camara_em": "2026-12-10T04:31:36+00:00"
+    },
+    "retrato_anterior": {
+      "dia": "2026-12-09",
+      "dados_camara_em": "2026-12-09T04:31:36+00:00"
+    },
+    "linha_de_base": null,
+    "total_eventos": 2,
+    "total_por_tipo": {
+      "entrou": 0,
+      "saiu": 1,
+      "situacao": 1,
+      "relator": 0,
+      "parecer": 0,
+      "etiquetas": 0
+    }
+  },
+  "eventos": [
+    {
+      "tipo": "saiu",
+      "id": 2388105,
+      "identificacao": "PL 4501/2023",
+      "comissao": "CE",
+      "link": "https://www.camara.leg.br/propostas-legislativas/2388105",
+      "motivo": {
+        "codigo": "outro_orgao",
+        "texto": "foi para outro órgão"
+      },
+      "destino": {
+        "orgao": "",
+        "situacao": "",
+        "apensado_a": null
+      },
+      "outros_fatos": [],
+      "tramitacoes": [
+        {
+          "sequencia": 27,
+          "data_hora": "2026-12-09T10:00",
+          "orgao": "CE",
+          "codigo": "330",
+          "descricao": "Leitura e publicação do Parecer"
+        },
+        {
+          "sequencia": 28,
+          "data_hora": "2026-12-09T10:00",
+          "orgao": "CE",
+          "codigo": "220",
+          "descricao": "Discussão (Inicio e Continuacao)"
+        },
+        {
+          "sequencia": 29,
+          "data_hora": "2026-12-09T10:00",
+          "orgao": "CE",
+          "codigo": "227",
+          "descricao": "Encerramento de Discussão"
+        },
+        {
+          "sequencia": 30,
+          "data_hora": "2026-12-09T10:00",
+          "orgao": "CE",
+          "codigo": "231",
+          "descricao": "Votação"
+        },
+        {
+          "sequencia": 31,
+          "data_hora": "2026-12-09T10:00",
+          "orgao": "CE",
+          "codigo": "336",
+          "descricao": "Aprovação do Parecer"
+        }
+      ]
+    },
+    {
+      "tipo": "situacao",
+      "id": 2430304,
+      "identificacao": "PL 1461/2024",
+      "comissao": "CE",
+      "link": "https://www.camara.leg.br/propostas-legislativas/2430304",
+      "de": "Aguardando Deliberação",
+      "para": "Pronta para Pauta",
+      "comissao_de": "CE",
+      "tramitacoes": [
+        {
+          "sequencia": 21,
+          "data_hora": "2026-12-09T10:00",
+          "orgao": "CE",
+          "codigo": "250",
+          "descricao": "Retirada de Pauta"
+        }
+      ]
+    }
+  ],
+  "ressalvas": []
+}
