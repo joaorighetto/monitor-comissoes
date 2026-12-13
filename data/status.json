@@ -1,14 +1,14 @@
 {
   "versao_formato": 1,
   "resultado": "ok",
-  "verificado_em": "2026-12-12T19:45:42-03:00",
-  "data_referencia": "2026-12-12",
+  "verificado_em": "2026-12-13T19:17:17-03:00",
+  "data_referencia": "2026-12-13",
   "tentativas": 1,
   "falha": null,
   "variacao_aceita": null,
   "ultimo_retrato_bom": {
-    "gerado_em": "2026-12-12T19:41:36-03:00",
-    "dados_camara_em": "2026-12-12T04:31:21+00:00",
+    "gerado_em": "2026-12-13T19:12:02-03:00",
+    "dados_camara_em": "2026-12-13T04:31:34+00:00",
     "total_itens": 103,
     "estoque_bruto": 1505
   }
