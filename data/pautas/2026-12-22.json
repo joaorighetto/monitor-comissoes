@@ -9,16 +9,16 @@
     "linha_de_base": null
   },
   "checagem": {
-    "checada_em": "2026-12-22T04:58:52-03:00",
+    "checada_em": "2026-12-22T13:13:42-03:00",
     "janela": {
       "inicio": "2026-12-15",
       "fim": "2026-12-29"
     },
     "lote": {
-      "dados_camara_em": "2026-12-21T04:31:46+00:00"
+      "dados_camara_em": "2026-12-22T04:31:53+00:00"
     },
     "inventario": {
-      "gerado_em": "2026-12-21T13:07:41-03:00"
+      "gerado_em": "2026-12-22T11:34:04-03:00"
     },
     "deputados_novo_em_exercicio": [
       {
