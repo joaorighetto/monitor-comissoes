@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "versao_formato": 1,
+    "data": "2026-12-24",
+    "comissoes": [
+      "CE",
+      "CREDN"
+    ],
+    "linha_de_base": null
+  },
+  "checagem": {
+    "checada_em": "2026-12-24T04:54:21-03:00",
+    "janela": {
+      "inicio": "2026-12-17",
+      "fim": "2026-12-31"
+    },
+    "lote": {
+      "dados_camara_em": "2026-12-23T04:31:51+00:00"
+    },
+    "inventario": {
+      "gerado_em": "2026-12-23T11:16:45-03:00"
+    },
+    "deputados_novo_em_exercicio": [
+      {
+        "id": 156190,
+        "nome": "Marcel van Hattem"
+      },
+      {
+        "id": 204365,
+        "nome": "Gilson Marques"
+      },
+      {
+        "id": 204455,
+        "nome": "Luiz Lima"
+      },
+      {
+        "id": 204528,
+        "nome": "Adriana Ventura"
+      },
+      {
+        "id": 220633,
+        "nome": "Ricardo Salles"
+      }
+    ],
+    "reunioes": []
+  },
+  "alteracoes": []
+}
