@@ -1,8 +1,8 @@
 {
   "meta": {
     "versao_formato": 3,
-    "gerado_em": "2026-12-24T11:18:49-03:00",
-    "dados_camara_em": "2026-12-24T04:31:44+00:00",
+    "gerado_em": "2026-12-25T11:15:28-03:00",
+    "dados_camara_em": "2026-12-25T04:31:56+00:00",
     "comissoes": [
       "CE",
       "CREDN"
@@ -78,7 +78,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2023-03-28T00:00:00",
       "ultimo_status_sequencia": 80,
-      "parado_ha_dias": 1367,
+      "parado_ha_dias": 1368,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -114,7 +114,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2023-03-30T00:00:00",
       "ultimo_status_sequencia": 31,
-      "parado_ha_dias": 1365,
+      "parado_ha_dias": 1366,
       "apensado_a": {
         "id": 2190633,
         "identificacao": "PL 155/2019",
@@ -154,7 +154,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2023-03-30T00:00:00",
       "ultimo_status_sequencia": 31,
-      "parado_ha_dias": 1365,
+      "parado_ha_dias": 1366,
       "apensado_a": {
         "id": 2190633,
         "identificacao": "PL 155/2019",
@@ -194,7 +194,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2023-05-11T13:50:00",
       "ultimo_status_sequencia": 41,
-      "parado_ha_dias": 1323,
+      "parado_ha_dias": 1324,
       "apensado_a": {
         "id": 2183535,
         "identificacao": "PL 10786/2018",
@@ -234,7 +234,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2023-05-17T21:41:00",
       "ultimo_status_sequencia": 51,
-      "parado_ha_dias": 1317,
+      "parado_ha_dias": 1318,
       "apensado_a": {
         "id": 1555282,
         "identificacao": "PL 2279/2015",
@@ -274,7 +274,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -314,7 +314,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -354,7 +354,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -394,7 +394,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -434,7 +434,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -470,7 +470,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -510,7 +510,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -550,7 +550,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -590,7 +590,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -630,7 +630,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -670,7 +670,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -710,7 +710,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -750,7 +750,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -790,7 +790,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -830,7 +830,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -870,7 +870,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -910,7 +910,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -950,7 +950,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -990,7 +990,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1030,7 +1030,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1070,7 +1070,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1110,7 +1110,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1150,7 +1150,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1190,7 +1190,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 43,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -1226,7 +1226,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1266,7 +1266,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1306,7 +1306,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1346,7 +1346,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 43,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 946171,
         "identificacao": "PL 251/2015",
@@ -1386,7 +1386,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 43,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 946171,
         "identificacao": "PL 251/2015",
@@ -1426,7 +1426,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1466,7 +1466,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 60,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -1502,7 +1502,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1542,7 +1542,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1594,7 +1594,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 67,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -1630,7 +1630,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1670,7 +1670,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1710,7 +1710,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1750,7 +1750,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1790,7 +1790,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1830,7 +1830,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1870,7 +1870,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1910,7 +1910,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 27,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -1946,7 +1946,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -1986,7 +1986,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -2026,7 +2026,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -2066,7 +2066,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -2106,7 +2106,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -2146,7 +2146,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -2186,7 +2186,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -2226,7 +2226,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -2266,7 +2266,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 186,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 260688,
         "identificacao": "PL 3961/2004",
@@ -2306,7 +2306,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 40,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -2343,7 +2343,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 21,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -2379,7 +2379,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 60,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 2056684,
         "identificacao": "PL 3758/2015",
@@ -2419,7 +2419,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 20,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -2467,7 +2467,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 19,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -2503,7 +2503,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 67,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": {
         "id": 2137635,
         "identificacao": "PL 7643/2017",
@@ -2543,7 +2543,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-04-09T00:00:00",
       "ultimo_status_sequencia": 20,
-      "parado_ha_dias": 624,
+      "parado_ha_dias": 625,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -2579,7 +2579,7 @@
       "situacao": "Pronta para Pauta",
       "ultimo_status_em": "2025-05-07T09:40:00",
       "ultimo_status_sequencia": 28,
-      "parado_ha_dias": 596,
+      "parado_ha_dias": 597,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -2615,7 +2615,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-07-02T00:00:00",
       "ultimo_status_sequencia": 18,
-      "parado_ha_dias": 540,
+      "parado_ha_dias": 541,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -2651,7 +2651,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-07-08T00:00:00",
       "ultimo_status_sequencia": 22,
-      "parado_ha_dias": 534,
+      "parado_ha_dias": 535,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -2688,7 +2688,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-09-10T14:27:00",
       "ultimo_status_sequencia": 23,
-      "parado_ha_dias": 470,
+      "parado_ha_dias": 471,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -2725,7 +2725,7 @@
       "situacao": "Aguardando Designação de Relator(a)",
       "ultimo_status_em": "2025-09-26T17:50:28",
       "ultimo_status_sequencia": 15,
-      "parado_ha_dias": 454,
+      "parado_ha_dias": 455,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": null,
@@ -2756,7 +2756,7 @@
       "situacao": "Pronta para Pauta",
       "ultimo_status_em": "2025-10-08T09:30:00",
       "ultimo_status_sequencia": 38,
-      "parado_ha_dias": 442,
+      "parado_ha_dias": 443,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -2792,7 +2792,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-10-08T20:19:00",
       "ultimo_status_sequencia": 17,
-      "parado_ha_dias": 442,
+      "parado_ha_dias": 443,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -2829,7 +2829,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-10-16T00:00:00",
       "ultimo_status_sequencia": 42,
-      "parado_ha_dias": 434,
+      "parado_ha_dias": 435,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -2865,7 +2865,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-10-21T00:00:00",
       "ultimo_status_sequencia": 36,
-      "parado_ha_dias": 429,
+      "parado_ha_dias": 430,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -2901,7 +2901,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-10-21T00:00:00",
       "ultimo_status_sequencia": 36,
-      "parado_ha_dias": 429,
+      "parado_ha_dias": 430,
       "apensado_a": {
         "id": 2342042,
         "identificacao": "PLP 153/2022",
@@ -2941,7 +2941,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-10-27T21:57:00",
       "ultimo_status_sequencia": 17,
-      "parado_ha_dias": 423,
+      "parado_ha_dias": 424,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -2977,7 +2977,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-10-27T21:57:00",
       "ultimo_status_sequencia": 17,
-      "parado_ha_dias": 423,
+      "parado_ha_dias": 424,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3020,7 +3020,7 @@
       "situacao": "Pronta para Pauta",
       "ultimo_status_em": "2025-10-28T13:48:00",
       "ultimo_status_sequencia": 23,
-      "parado_ha_dias": 422,
+      "parado_ha_dias": 423,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3056,7 +3056,7 @@
       "situacao": "Pronta para Pauta",
       "ultimo_status_em": "2025-12-03T09:36:00",
       "ultimo_status_sequencia": 29,
-      "parado_ha_dias": 386,
+      "parado_ha_dias": 387,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3092,7 +3092,7 @@
       "situacao": "Pronta para Pauta",
       "ultimo_status_em": "2025-12-09T20:52:00",
       "ultimo_status_sequencia": 35,
-      "parado_ha_dias": 380,
+      "parado_ha_dias": 381,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3135,7 +3135,7 @@
       "situacao": "Pronta para Pauta",
       "ultimo_status_em": "2025-12-11T00:00:00",
       "ultimo_status_sequencia": 21,
-      "parado_ha_dias": 378,
+      "parado_ha_dias": 379,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3171,7 +3171,7 @@
       "situacao": "Pronta para Pauta",
       "ultimo_status_em": "2025-12-17T00:00:00",
       "ultimo_status_sequencia": 90,
-      "parado_ha_dias": 372,
+      "parado_ha_dias": 373,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3207,7 +3207,7 @@
       "situacao": "Pronta para Pauta",
       "ultimo_status_em": "2025-12-17T00:00:00",
       "ultimo_status_sequencia": 90,
-      "parado_ha_dias": 372,
+      "parado_ha_dias": 373,
       "apensado_a": {
         "id": 495615,
         "identificacao": "PL 791/2011",
@@ -3247,7 +3247,7 @@
       "situacao": "Pronta para Pauta",
       "ultimo_status_em": "2025-12-17T00:00:00",
       "ultimo_status_sequencia": 90,
-      "parado_ha_dias": 372,
+      "parado_ha_dias": 373,
       "apensado_a": {
         "id": 495615,
         "identificacao": "PL 791/2011",
@@ -3287,7 +3287,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2025-12-19T19:19:00",
       "ultimo_status_sequencia": 15,
-      "parado_ha_dias": 370,
+      "parado_ha_dias": 371,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3323,7 +3323,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2026-03-03T21:52:00",
       "ultimo_status_sequencia": 17,
-      "parado_ha_dias": 296,
+      "parado_ha_dias": 297,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3372,7 +3372,7 @@
       "situacao": "Aguardando Designação de Relator(a)",
       "ultimo_status_em": "2026-03-19T16:14:00",
       "ultimo_status_sequencia": 45,
-      "parado_ha_dias": 280,
+      "parado_ha_dias": 281,
       "apensado_a": {
         "id": 2319916,
         "identificacao": "PL 936/2022",
@@ -3406,7 +3406,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2026-03-20T14:18:00",
       "ultimo_status_sequencia": 62,
-      "parado_ha_dias": 279,
+      "parado_ha_dias": 280,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3443,7 +3443,7 @@
       "situacao": "Aguardando Designação de Relator(a)",
       "ultimo_status_em": "2026-04-07T14:05:00",
       "ultimo_status_sequencia": 19,
-      "parado_ha_dias": 261,
+      "parado_ha_dias": 262,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": null,
@@ -3473,7 +3473,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2026-04-08T21:11:00",
       "ultimo_status_sequencia": 34,
-      "parado_ha_dias": 260,
+      "parado_ha_dias": 261,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3509,7 +3509,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2026-04-08T21:11:00",
       "ultimo_status_sequencia": 17,
-      "parado_ha_dias": 260,
+      "parado_ha_dias": 261,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3570,7 +3570,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2026-04-15T21:49:00",
       "ultimo_status_sequencia": 15,
-      "parado_ha_dias": 253,
+      "parado_ha_dias": 254,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3606,7 +3606,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2026-04-28T23:24:00",
       "ultimo_status_sequencia": 29,
-      "parado_ha_dias": 240,
+      "parado_ha_dias": 241,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3642,7 +3642,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2026-05-06T13:49:00",
       "ultimo_status_sequencia": 23,
-      "parado_ha_dias": 232,
+      "parado_ha_dias": 233,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3678,7 +3678,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2026-05-13T11:55:00",
       "ultimo_status_sequencia": 26,
-      "parado_ha_dias": 225,
+      "parado_ha_dias": 226,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3714,7 +3714,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2026-05-13T11:55:00",
       "ultimo_status_sequencia": 26,
-      "parado_ha_dias": 225,
+      "parado_ha_dias": 226,
       "apensado_a": {
         "id": 2495687,
         "identificacao": "PL 1577/2025",
@@ -3773,7 +3773,7 @@
       "situacao": "Pronta para Pauta",
       "ultimo_status_em": "2026-06-03T13:05:00",
       "ultimo_status_sequencia": 23,
-      "parado_ha_dias": 204,
+      "parado_ha_dias": 205,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3809,7 +3809,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2026-06-18T14:34:55",
       "ultimo_status_sequencia": 64,
-      "parado_ha_dias": 189,
+      "parado_ha_dias": 190,
       "apensado_a": {
         "id": 1212477,
         "identificacao": "PL 1166/2015",
@@ -3849,7 +3849,7 @@
       "situacao": "Pronta para Pauta",
       "ultimo_status_em": "2026-07-08T10:00:00",
       "ultimo_status_sequencia": 36,
-      "parado_ha_dias": 169,
+      "parado_ha_dias": 170,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3904,7 +3904,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2026-07-15T16:57:00",
       "ultimo_status_sequencia": 16,
-      "parado_ha_dias": 162,
+      "parado_ha_dias": 163,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -3940,7 +3940,7 @@
       "situacao": "Aguardando Designação de Relator(a)",
       "ultimo_status_em": "2026-11-04T14:36:00",
       "ultimo_status_sequencia": 29,
-      "parado_ha_dias": 50,
+      "parado_ha_dias": 51,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": null,
@@ -3977,7 +3977,7 @@
       "situacao": "Pronta para Pauta",
       "ultimo_status_em": "2026-11-11T10:00:00",
       "ultimo_status_sequencia": 68,
-      "parado_ha_dias": 43,
+      "parado_ha_dias": 44,
       "apensado_a": {
         "id": 2086175,
         "identificacao": "PL 5432/2016",
@@ -4030,7 +4030,7 @@
       "situacao": "Aguardando Designação de Relator(a)",
       "ultimo_status_em": "2026-11-24T00:00:00",
       "ultimo_status_sequencia": 17,
-      "parado_ha_dias": 30,
+      "parado_ha_dias": 31,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": null,
@@ -4067,7 +4067,7 @@
       "situacao": "Aguardando Parecer",
       "ultimo_status_em": "2026-11-24T13:59:26",
       "ultimo_status_sequencia": 47,
-      "parado_ha_dias": 30,
+      "parado_ha_dias": 31,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
@@ -4103,7 +4103,7 @@
       "situacao": "Pronta para Pauta",
       "ultimo_status_em": "2026-12-09T10:00:00",
       "ultimo_status_sequencia": 21,
-      "parado_ha_dias": 15,
+      "parado_ha_dias": 16,
       "apensado_a": null,
       "principal_nao_localizada": false,
       "relator": {
