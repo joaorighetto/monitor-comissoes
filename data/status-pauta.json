@@ -1,10 +1,7 @@
 {
   "versao_formato": 1,
-  "resultado": "falha",
-  "verificado_em": "2027-01-01T06:04:37-03:00",
-  "falha": {
-    "categoria": "api_deputados",
-    "motivo": "não foi possível obter os deputados do NOVO: deputados?siglaPartido=NOVO&itens=100: <urlopen error timed out>"
-  },
-  "ultima_checagem_boa": "2026-12-31T20:36:31-03:00"
+  "resultado": "ok",
+  "verificado_em": "2027-01-01T13:56:35-03:00",
+  "falha": null,
+  "ultima_checagem_boa": "2027-01-01T13:56:29-03:00"
 }
