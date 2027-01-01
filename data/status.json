@@ -1,10 +1,13 @@
 {
   "versao_formato": 1,
-  "resultado": "ok",
-  "verificado_em": "2026-12-31T11:56:34-03:00",
-  "data_referencia": "2026-12-31",
-  "tentativas": 1,
-  "falha": null,
+  "resultado": "falha",
+  "verificado_em": "2027-01-01T13:59:44-03:00",
+  "data_referencia": "2027-01-01",
+  "tentativas": 4,
+  "falha": {
+    "categoria": "fonte_indisponivel",
+    "motivo": "proposicoesAutores-2027.csv: HTTP 404"
+  },
   "variacao_aceita": null,
   "ultimo_retrato_bom": {
     "gerado_em": "2026-12-31T11:52:28-03:00",
